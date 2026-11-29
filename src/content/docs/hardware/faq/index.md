@@ -14,7 +14,7 @@ please do so in the Discourse._
 - [Help! I need to speak to someone!](/hardware/faq/help-i-need-to-speak-to-someone/)
 - AGIO
   - [UDP](/hardware/faq/udp/)
-  - [RTK/NTRIP corrections](/hardware/faq/rtk-ntrip-corrections/)
+  - [RTK/NTRIP corrections](/software/setup/rtk/)
   - [Serial/COM ports](/hardware/faq/serial-com-ports/)
   - [AgIO and AgOpenGPS - networking](/hardware/networking/)
 - AgOpenGPS
