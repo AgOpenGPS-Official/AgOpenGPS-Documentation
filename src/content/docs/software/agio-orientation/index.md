@@ -2,7 +2,9 @@
 title: 'AgIO Orientation'
 description: 'Detailed explanation of AgIO user interface and functionality'
 sidebar:
+  label: 'AgIO'
   order: 3
+childList: true
 ---
 
 _Screenshots from AgIO 6.8.6._
@@ -113,9 +115,9 @@ This dialog allows you to configure network adapters and subnets:
 9. **Network Prop** – Opens the network connections in the Windows Control
    Panel.
 10. **UDP Off** – Switches UDP off.
-11. **UDP Monitor** – Opens the [UDP Monitor](/software/udp-monitor/).
+11. **UDP Monitor** – Opens the [UDP Monitor](/software/agio-orientation/udp-monitor/).
 
-For a step-by-step guide, see [Ethernet Setup](/software/ethernet-setup/).
+For a step-by-step guide, see [Ethernet Setup](/software/setup/ethernet/).
 
 ---
 
@@ -142,7 +144,7 @@ This section covers connecting serial devices:
 
 This section explains the NTRIP client, which fetches RTK corrections over the
 internet. Open it from the RTCM menu with **NTRIP**. For a step-by-step guide,
-see [RTK Setup](/software/rtk-setup/).
+see [RTK Setup](/software/setup/rtk/).
 
 ![The Source tab of the NTRIP Client Settings, with numbered areas](./img/agio-rtk.png)
 
@@ -190,9 +192,9 @@ see [RTK Setup](/software/rtk-setup/).
    settings, including the RTK settings.
 3. **Log Viewer** – Shows the AgIO event log.
 4. **UDP Monitor** – View UDP packets sent and received by AgIO, including PGNs,
-   NTRIP, and NMEA strings. See [UDP Monitor](/software/udp-monitor/).
+   NTRIP, and NMEA strings. See [UDP Monitor](/software/agio-orientation/udp-monitor/).
 5. **Serial Monitor** – Connect to any serial port and monitor its activity.
-   See [Serial Monitor](/software/serial-monitor/).
+   See [Serial Monitor](/software/agio-orientation/serial-monitor/).
 6. **AgDiag** – Starts AgDiag, a separate diagnostics program.
 7. **Module Sim** – Starts ModSim, a separate program that simulates the
    modules.
@@ -244,7 +246,7 @@ For RTK corrections from a radio modem connected to the tablet.
 
 For RTK corrections that arrive on a serial port, for example from an external
 radio with a serial output. AgIO passes them on to the GNSS receiver. For a
-step-by-step guide, see [RTK Setup](/software/rtk-setup/).
+step-by-step guide, see [RTK Setup](/software/setup/rtk/).
 
 1. **Port and Baud** – The serial port the corrections arrive on, and its baud
    rate. Connect and disconnect with the plug buttons; the magnifying glass

@@ -13,7 +13,7 @@ Based on the PGNs one can create modules for the Steering, GPS, Machine, IMU,
 etc.
 
 There's a detailed guide on ethernet configuration
-[here](/software/ethernet-setup/)
+[here](/software/setup/ethernet/)
 
 If you are debugging in Wireshark, there's a work-in-progress protocol decoder
 available here:

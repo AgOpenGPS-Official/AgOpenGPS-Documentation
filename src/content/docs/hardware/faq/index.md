@@ -18,7 +18,7 @@ please do so in the Discourse._
   - [Serial/COM ports](/hardware/faq/serial-com-ports/)
   - [AgIO and AgOpenGPS - networking](/hardware/networking/)
 - AgOpenGPS
-  - [Is AGIO running? AgIO?](/hardware/faq/is-agio-running-agio/)
+  - [Is AGIO running? AgIO?](/software/troubleshooting/is-agio-running/)
 - U-blox F9P
   - Firmware and configuration fails (TODO: Link)
   - VTG? (TODO: Link)

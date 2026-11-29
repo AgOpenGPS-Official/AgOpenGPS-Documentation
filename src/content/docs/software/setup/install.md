@@ -2,7 +2,7 @@
 title: 'Install AgOpenGPS and AgIO'
 description: 'Step‑by‑step guide to install open‑source auto‑steer software AgOpenGPS on Windows'
 sidebar:
-  order: 2
+  order: 1
 ---
 
 Step 1 of the software setup process is to install the AgOpenGPS software. There

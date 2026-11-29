@@ -1,8 +1,8 @@
 ---
-title: 'Frequently asked questions / problems and solutions'
+title: 'Troubleshooting'
 sidebar:
-  label: 'FAQ'
-  order: 11
+  order: 5
+childList: true
 ---
 
 ## AgOpenGPS

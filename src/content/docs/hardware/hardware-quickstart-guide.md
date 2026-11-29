@@ -45,7 +45,7 @@ either:
 - Use an existing correction source, at no extra hardware cost: a government
   network, a free community caster such as RTK2go or Centipede, or a commercial
   service (usually much more expensive, for little extra value to most farmers).
-  See [RTK setup](/software/rtk-setup/).
+  See [RTK setup](/software/setup/rtk/).
 - [Build your own RTK base station](https://github.com/lansalot/FreeRTK/blob/main/README.md).
 
 ## Before you order

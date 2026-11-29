@@ -1,7 +1,7 @@
 ---
 title: 'UDP Monitor'
 sidebar:
-  order: 7
+  order: 1
 ---
 
 ![image](./img/agio-udp-monitor.png)

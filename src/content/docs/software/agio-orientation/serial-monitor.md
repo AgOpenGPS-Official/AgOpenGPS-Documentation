@@ -1,7 +1,7 @@
 ---
 title: 'Serial Monitor'
 sidebar:
-  order: 8
+  order: 2
 ---
 
 ![image](./img/agio-serial-monitor.png)
