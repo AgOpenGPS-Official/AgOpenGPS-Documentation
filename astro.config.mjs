@@ -91,6 +91,7 @@ export default defineConfig({
           items: [{ autogenerate: { directory: 'software', collapsed: true } }],
         },
         { label: 'Safety and disclaimer', link: '/safety/' },
+        { label: 'Glossary', link: '/glossary/' },
       ],
       routeMiddleware: './src/routeData.ts',
       components: {

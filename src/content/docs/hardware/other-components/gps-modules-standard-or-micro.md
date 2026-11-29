@@ -9,7 +9,7 @@ sidebar:
 The GNSS module interprets the raw satellite signals collected by your antenna,
 turning them into usable location data.
 
-The systems work with NMEA strings (data that came from GNSS receivers with
+The systems work with [NMEA strings](/glossary/#nmea) (data that came from GNSS receivers with
 actual position, ground speed, heading, and so on.) So, to know where your
 tractor is you need one.
 

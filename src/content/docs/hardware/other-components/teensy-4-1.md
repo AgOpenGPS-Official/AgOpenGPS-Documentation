@@ -15,7 +15,7 @@ board and handles the fast, hardware‑level work:
 2. Passes that data to the AgOpenGPS app on the cab tablet over Ethernet or USB.
 3. Receives the steer‑angle command the app calculates (for example, “turn 12 °
    left”).
-4. Sends a matching PWM or CAN signal to the Cytron driver or hydraulic valve so
+4. Sends a matching [PWM](/glossary/#pwm) or CAN signal to the Cytron driver or hydraulic valve so
    the steering motor moves the wheels.
 
 In short, Teensy 4.1 is the real‑time messenger that links your tractor’s
@@ -33,7 +33,7 @@ specifically.
 
 If you buy a Teensy with pins soldered, installation is as simple as checking
 the ethernet pins are soldered (Ethernet Capability section), the correct
-firmware has been installed on the module (see configuring the Teensy section),
+[firmware](/glossary/#firmware) has been installed on the module (see configuring the Teensy section),
 and seating the module onto the PCB
 
 If you haven't bought a module with pins soldered, then solder up the header

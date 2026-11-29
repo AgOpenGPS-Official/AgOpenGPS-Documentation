@@ -6,10 +6,10 @@ sidebar:
 
 #### Message formats
 
-PGNs are described here:
+[PGNs](/glossary/#pgn) are described here:
 https://github.com/AgOpenGPS-Official/Boards/blob/main/PGN.md
 
-Based on the PGNs one can create modules for the Steering, GPS, Machine, IMU,
+Based on the PGNs one can create [modules](/glossary/#module) for the Steering, GPS, Machine, IMU,
 etc.
 
 There's a detailed guide on ethernet configuration
