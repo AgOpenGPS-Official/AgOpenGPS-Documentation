@@ -51,7 +51,7 @@ installed on your PC. U-Center might need .NET environments. Brute force
 
 There are two common mistakes that you can easily avoid:
 
-- **Always use 460,000 baud rate.**
+- **Always use 460,000 [baud rate](/glossary/#baud-rate).**
 - **Always Save Config.**
 
 ### Connecting the F9P to PC

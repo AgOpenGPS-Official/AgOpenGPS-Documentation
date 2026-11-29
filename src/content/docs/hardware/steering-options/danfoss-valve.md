@@ -17,7 +17,7 @@ plumbing is required. If you have one of these, you do not need a Cytron, but
 your board must have the TC4227 (PCB4.1) chip installed. JLCPCB will fit these
 to version 4 builds if they're in stock at time of ordering them.
 
-Instead of sending a typical left or right PWM signal down separate channels,
+Instead of sending a typical left or right [PWM](/glossary/#pwm) signal down separate channels,
 what they do instead is energise (or unlock) the Danfoss with the right channel
 and send a varying PWM signal down the left channel, where 50% is straight
 ahead, approx 15-25% is full left and 75-85% is full right (this is part of the

@@ -35,7 +35,7 @@ This section describes the main AgIO window and its key areas:
 
    ![The small Ethernet Configuration dialog for switching UDP on](./img/agio-ethernet.png)
 
-3. **Modules and Status** – Each icon represents a module: IMU, steering, GNSS
+3. **Modules and Status** – Each icon represents a [module](/glossary/#module): IMU, steering, GNSS
    receiver and machine. Tap an icon to open the dialog for connecting to serial
    ports.
 
@@ -49,7 +49,7 @@ This section describes the main AgIO window and its key areas:
    section).
 
 5. **Position Information** – Shows the current latitude and longitude. Tap the
-   icon to view a dialog with all NMEA information.
+   icon to view a dialog with all [NMEA](/glossary/#nmea) information.
 
 6. **Settings Menu** – See [Menus](#menus) below.
 
@@ -127,7 +127,7 @@ For a step-by-step guide, see [Ethernet Setup](/software/setup/ethernet/).
 
 This section covers connecting serial devices:
 
-1. **GPS** – Choose the serial COM port and baud rate of a serial GNSS receiver,
+1. **GPS** – Choose the serial COM port and [baud rate](/glossary/#baud-rate) of a serial GNSS receiver,
    then tap the green connect button.
 2. **RTCM** – If the RTK corrections go to the receiver through a different
    port than the GPS data, connect that port here.
@@ -191,7 +191,7 @@ see [RTK Setup](/software/setup/rtk/).
 2. **Profiles** – Create, open and save AgIO profiles. A profile stores all AgIO
    settings, including the RTK settings.
 3. **Log Viewer** – Shows the AgIO event log.
-4. **UDP Monitor** – View UDP packets sent and received by AgIO, including PGNs,
+4. **UDP Monitor** – View UDP packets sent and received by AgIO, including [PGNs](/glossary/#pgn),
    NTRIP, and NMEA strings. See [UDP Monitor](/software/agio-orientation/udp-monitor/).
 5. **Serial Monitor** – Connect to any serial port and monitor its activity.
    See [Serial Monitor](/software/agio-orientation/serial-monitor/).

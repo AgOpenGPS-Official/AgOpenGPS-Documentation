@@ -8,10 +8,10 @@ sidebar:
 
 ![image](./img/agio-serial-monitor-legend.png)
 
-1. Connect to any USB com port and see what is happening. Use 115200 Baud for
+1. Connect to any USB com port and see what is happening. Use 115200 [Baud](/glossary/#baud-rate) for
    Teensy and 38400 for Arduino.
 
-2. If you touch the "Log" button - it will show you the incoming NMEA sentence
+2. If you touch the "Log" button - it will show you the incoming [NMEA](/glossary/#nmea) sentence
    data to AgIO.
 
 3. You can save what was displayed to a log file zAgIO_SerialMon_log.txt saved

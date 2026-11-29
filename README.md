@@ -43,6 +43,27 @@ Playing with electronics is risky.
 If you rename or move a page, add its old URL to
 [`redirects.json`](redirects.json) so existing links keep working.
 
+## Glossary
+
+The [glossary](src/content/docs/glossary.md) has two parts.
+
+**Abbreviations** lists what each abbreviation stands for. Add a row when a
+page uses an abbreviation that isn't everyday language and the text around it
+doesn't make clear what it means. Leave out product, part and company names.
+Only abbreviations with an entry under Terms are linked.
+
+**Terms** explains technical terms that come up on several pages but have no
+page of their own. If a guide or hardware page already explains a term, link to
+that page instead of adding it to the glossary. An entry starts with a
+one-sentence definition in bold, stays short, and ends with an italic
+_See also:_ line.
+
+When you link a term to the glossary or to the page that explains it:
+
+- link only its first use on a page
+- don't link it in headings, step instructions, tables or UI labels
+- don't link it on the page that is about the term itself
+
 ## Building
 
 The site is built with [Astro](https://astro.build/) and

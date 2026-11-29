@@ -50,7 +50,7 @@ Building and using autosteer on real machinery is at your own risk. Read
 
 ## Mapping and section control
 
-This software reads NMEA strings for the purpose of recording and mapping
+This software reads [NMEA strings](/glossary/#nmea) for the purpose of recording and mapping
 position information for Agricultural use. Also it has up to 16 Sections to
 control implements application of product preventing over-application.
 

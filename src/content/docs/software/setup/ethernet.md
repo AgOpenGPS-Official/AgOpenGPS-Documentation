@@ -7,7 +7,7 @@ sidebar:
 
 _Checked against AgIO 6.8.6._
 
-Your modules, such as the steer module or the all-in-one board, talk to AgIO
+Your [modules](/glossary/#module), such as the steer module or the all-in-one board, talk to AgIO
 over an Ethernet cable. For that to work, the tablet and the modules need
 addresses on the same network. This page shows you how to give the tablet its
 address, set up AgIO for Ethernet and check that the modules answer.

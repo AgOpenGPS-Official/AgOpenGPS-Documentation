@@ -89,7 +89,7 @@ instead:
 
 ![image](./img/keya8pindeutsch.png)
 
-You’ll need a modified firmware and while the hope is that this eventually goes
+You’ll need a modified [firmware](/glossary/#firmware) and while the hope is that this eventually goes
 to mainstream, at the moment it’s still considered as in-testing, so I haven’t
 submitted a PR to the main branch as yet.
 

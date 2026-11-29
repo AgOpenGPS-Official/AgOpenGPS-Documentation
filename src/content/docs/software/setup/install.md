@@ -25,7 +25,7 @@ To follow along with section 1, download the
 The linked video above also introduces 'AOGConfigomatic', a handy program to
 simplify configuring your Teensy and GNSS receiver. You can
 [download AOGConfigomatic here](https://github.com/lansalot/AOGConfigOMatic/releases).
-If you have already done this, or have configured firmware through other
+If you have already done this, or have configured [firmware](/glossary/#firmware) through other
 methods, don't worry - just be sure you've configured them correctly to avoid
 headaches in the future!
 
