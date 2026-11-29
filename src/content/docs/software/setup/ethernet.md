@@ -1,7 +1,7 @@
 ---
 title: 'Ethernet Setup'
 sidebar:
-  order: 5
+  order: 2
 ---
 
 Ethernet setup requires a hardwired connection from your computer to the module.

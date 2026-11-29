@@ -1,8 +1,7 @@
 ---
 title: 'Is AGIO running? AgIO?'
 sidebar:
-  order: 2
-  hidden: true
+  order: 1
 ---
 
 If you get this message:
@@ -16,7 +15,7 @@ It means one of the following:
 - if it is running, but you're still getting that message, ensure AGIO is
   talking to your steering board
   - this could mean checking your network settings - see
-    [here](/software/ethernet-setup/)
+    [here](/software/setup/ethernet/)
 - it could also mean AGIO is running, and your computer is talking to it - but
   it can't find a valid location. Ensure your antennas are outside and have a
   clear view of the sky

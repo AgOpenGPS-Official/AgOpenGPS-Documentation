@@ -1,6 +1,7 @@
 ---
 title: 'AgOpenGPS Orientation'
 sidebar:
+  label: 'AgOpenGPS'
   order: 4
 childList: true
 ---

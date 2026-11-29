@@ -1,7 +1,7 @@
 ---
 title: 'RTK Setup'
 sidebar:
-  order: 6
+  order: 3
 ---
 
 ## RTK Client Setup
