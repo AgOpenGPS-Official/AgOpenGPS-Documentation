@@ -7,7 +7,7 @@
   "/hardware/faq/rtk-ntrip-corrections/": "/software/setup/rtk/",
   "/hardware/FAQ/serial-com-ports/": "/hardware/faq/serial-com-ports/",
   "/hardware/FAQ/swapping-gps-ports/": "/hardware/faq/swapping-gps-ports/",
-  "/hardware/FAQ/udp/": "/hardware/faq/udp/",
+  "/hardware/faq/udp/": "/software/setup/ethernet/",
   "/hardware/Other-components/": "/hardware/other-components/",
   "/hardware/Other-components/CablingWiring/": "/hardware/other-components/cabling-and-wiring/",
   "/hardware/Other-components/Choosing-an-Antenna/": "/hardware/other-components/choosing-an-antenna/",

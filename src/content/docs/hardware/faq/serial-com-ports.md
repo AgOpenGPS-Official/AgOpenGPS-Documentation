@@ -17,7 +17,7 @@ can talk to your computer.
 USB ports aren't ideal for connecting in the tractor, as the vibration and such
 can cause them to come loose resulting in your losing connection temporarily.
 You may even have to go into AGIO to restart the communication process when the
-connection resumes. As a result, if you're building a board, [udp](/hardware/faq/udp/) is
+connection resumes. As a result, if you're building a board, [Ethernet](/software/setup/ethernet/) is
 the preferred connection method.
 
 Not to say that serial/COM ports are completely useless, but in the future,

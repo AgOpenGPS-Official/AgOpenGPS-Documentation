@@ -13,7 +13,7 @@ please do so in the Discourse._
 
 - [Help! I need to speak to someone!](/hardware/faq/help-i-need-to-speak-to-someone/)
 - AGIO
-  - [UDP](/hardware/faq/udp/)
+  - [Ethernet and UDP](/software/setup/ethernet/)
   - [RTK/NTRIP corrections](/software/setup/rtk/)
   - [Serial/COM ports](/hardware/faq/serial-com-ports/)
   - [AgIO and AgOpenGPS - networking](/hardware/networking/)
