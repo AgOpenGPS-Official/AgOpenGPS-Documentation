@@ -4,7 +4,7 @@
   "/hardware/FAQ/help-i-need-to-speak-to-someone/": "/hardware/faq/help-i-need-to-speak-to-someone/",
   "/hardware/faq/is-agio-running-agio/": "/software/troubleshooting/is-agio-running/",
   "/hardware/FAQ/problems-and-solutions/": "/hardware/faq/problems-and-solutions/",
-  "/hardware/FAQ/rtk-ntrip-corrections/": "/hardware/faq/rtk-ntrip-corrections/",
+  "/hardware/faq/rtk-ntrip-corrections/": "/software/setup/rtk/",
   "/hardware/FAQ/serial-com-ports/": "/hardware/faq/serial-com-ports/",
   "/hardware/FAQ/swapping-gps-ports/": "/hardware/faq/swapping-gps-ports/",
   "/hardware/FAQ/udp/": "/hardware/faq/udp/",
