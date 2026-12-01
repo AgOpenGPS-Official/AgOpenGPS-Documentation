@@ -1,5 +1,6 @@
 ---
 title: 'Troubleshooting'
+description: 'Common problems and what to check.'
 sidebar:
   order: 5
 childList: true

@@ -19,9 +19,9 @@ This dialog allows you to configure network adapters and subnets:
    adapters ('Up + Down').
 4. **Module Scan** – Lists the modules that answered, with their IP addresses
    and connection status (green = connected).
-5. **Module Subnet** – The subnet the modules reported. All devices must be on
-   the same subnet. Tap **Auto Fill New Subnet** to copy it into the fields
-   below.
+5. **Module Subnet** – The subnet the modules reached the tablet on, as they
+   report it in their answer to the scan. All devices must be on the same
+   subnet. Tap **Auto Fill New Subnet** to copy it into the fields below.
 6. **Enter New Subnet Address** – Enter a new subnet manually.
 7. **Set Subnet** – Sets the subnet address for AgIO and sends it to modules.
    The indicators should turn green if successful.

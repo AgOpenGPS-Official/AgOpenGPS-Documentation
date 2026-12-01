@@ -40,7 +40,7 @@
   "/hardware/kits/": "/hardware/steering-options/",
   "/hardware/suppliers/": "/hardware/suppliers-and-scammers/",
   "/hardware/tl-dr-cut-to-the-chase-what-do-i-buy/": "/hardware/hardware-quickstart-guide/",
-  "/software/01.-What-is-AgOpenGPS/": "/software/what-is-agopengps/",
+  "/software/01.-What-is-AgOpenGPS/": "/software/",
   "/software/02.-Install-AgOpenGPS-and-AgIO/": "/software/setup/install/",
   "/software/03.-AgIO-Orientation/": "/software/agio-orientation/",
   "/software/04.-AgOpenGPS-Orientation/": "/software/agopengps-orientation/",
@@ -55,5 +55,6 @@
   "/software/install-agopengps-and-agio/": "/software/setup/install/",
   "/software/rtk-setup/": "/software/setup/rtk/",
   "/software/serial-monitor/": "/software/agio-orientation/monitors/#serial-monitor",
-  "/software/udp-monitor/": "/software/agio-orientation/monitors/#udp-monitor"
+  "/software/udp-monitor/": "/software/agio-orientation/monitors/#udp-monitor",
+  "/software/what-is-agopengps/": "/software/"
 }

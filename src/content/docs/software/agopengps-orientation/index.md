@@ -1,5 +1,6 @@
 ---
 title: 'AgOpenGPS Orientation'
+description: 'The AgOpenGPS main screen, its menus and settings, auto steer and guidance lines.'
 sidebar:
   label: 'AgOpenGPS'
   order: 4
