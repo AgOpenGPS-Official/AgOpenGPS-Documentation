@@ -173,7 +173,7 @@ from your own base station.
 4. Switch **Radio** on and tap the green check mark. AgIO doesn't accept this
    without a selected channel.
 
-All settings are described under [Radio](/software/agio-orientation/#radio).
+All settings are described under [Radio](/software/agio-orientation/rtk-corrections/#radio).
 
 ### Corrections arriving on a serial port
 
@@ -185,7 +185,7 @@ All settings are described under [Radio](/software/agio-orientation/#radio).
 4. Switch **Serial Pass On** and tap the green check mark. AgIO restarts.
 
 All settings are described under
-[Serial Port](/software/agio-orientation/#serial-port).
+[Serial Port](/software/agio-orientation/rtk-corrections/#serial-port).
 
 ### Good to know
 

@@ -53,7 +53,7 @@ the same baud rate, otherwise the data arrives as unreadable characters or not
 at all. Modules connected over Ethernet don't have a baud rate.
 
 _See also: [Serial/COM ports](/hardware/faq/serial-com-ports/),
-[Serial Monitor](/software/agio-orientation/serial-monitor/)._
+[Serial Monitor](/software/agio-orientation/monitors/#serial-monitor)._
 
 ### Firmware
 
@@ -91,8 +91,8 @@ NMEA 2000, which comes up with CAN bus, is something different: a CAN bus
 network for boats.
 
 _See also: [Configuring the F9P](/hardware/boards/configuring-boards/configuring-the-zed-f9p/),
-[Serial Monitor](/software/agio-orientation/serial-monitor/),
-[UDP Monitor](/software/agio-orientation/udp-monitor/)._
+[Serial Monitor](/software/agio-orientation/monitors/#serial-monitor),
+[UDP Monitor](/software/agio-orientation/monitors/#udp-monitor)._
 
 ### PGN
 
@@ -103,7 +103,7 @@ module. The
 [PGN list](https://github.com/AgOpenGPS-Official/Boards/blob/main/PGN.md) in
 the Boards repository describes every message.
 
-_See also: [UDP Monitor](/software/agio-orientation/udp-monitor/)._
+_See also: [UDP Monitor](/software/agio-orientation/monitors/#udp-monitor)._
 
 ### PWM
 

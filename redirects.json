@@ -46,12 +46,14 @@
   "/software/04.-AgOpenGPS-Orientation/": "/software/agopengps-orientation/",
   "/software/05.-Ethernet-Setup/": "/software/setup/ethernet/",
   "/software/06.-RTK-Setup/": "/software/setup/rtk/",
-  "/software/07.-UDP-Monitor/": "/software/agio-orientation/udp-monitor/",
-  "/software/08.-Serial-Monitor/": "/software/agio-orientation/serial-monitor/",
+  "/software/07.-UDP-Monitor/": "/software/agio-orientation/monitors/#udp-monitor",
+  "/software/08.-Serial-Monitor/": "/software/agio-orientation/monitors/#serial-monitor",
+  "/software/agio-orientation/serial-monitor/": "/software/agio-orientation/monitors/#serial-monitor",
+  "/software/agio-orientation/udp-monitor/": "/software/agio-orientation/monitors/#udp-monitor",
   "/software/ethernet-setup/": "/software/setup/ethernet/",
   "/software/faq/": "/software/troubleshooting/",
   "/software/install-agopengps-and-agio/": "/software/setup/install/",
   "/software/rtk-setup/": "/software/setup/rtk/",
-  "/software/serial-monitor/": "/software/agio-orientation/serial-monitor/",
-  "/software/udp-monitor/": "/software/agio-orientation/udp-monitor/"
+  "/software/serial-monitor/": "/software/agio-orientation/monitors/#serial-monitor",
+  "/software/udp-monitor/": "/software/agio-orientation/monitors/#udp-monitor"
 }
