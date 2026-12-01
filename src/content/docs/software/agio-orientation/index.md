@@ -1,6 +1,6 @@
 ---
 title: 'AgIO Orientation'
-description: 'Detailed explanation of AgIO user interface and functionality'
+description: 'The AgIO main window, its menus, and the dialogs for connections, RTK corrections and monitoring.'
 sidebar:
   label: 'AgIO'
   order: 3
@@ -25,7 +25,7 @@ This section describes the main AgIO window and its key areas:
 
 2. **Connections** – Displays the IP addresses of the computer's network
    connections. Tap the network icon to configure networking. If UDP is off, a
-   dialog asks you to switch it on: tap **UDP Is Off** so it turns green, then
+   dialog asks you to switch it on: tap **UDP Off** so it turns green, then
    tap OK. (Linux users: this is where you can change the loopback address.)
    Once UDP is on, the icon opens the
    [Ethernet setup dialog](/software/agio-orientation/connections/#ethernet-udp-setup-dialog) instead. Below the icon,

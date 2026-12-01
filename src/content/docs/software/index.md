@@ -1,18 +1,22 @@
 ---
 title: 'Software'
+description: 'AgOpenGPS and AgIO: how to set them up and what every screen and dialog does.'
 childList: true
 ---
 
-This section focuses on everything after you have setup your hardware.
+AgOpenGPS comes as two Windows programs that you download and install together:
 
-By the time you really need this section, you will likely have set up your PCB,
-antenna, wheel angle sensor and any other items required as per the hardware
-section of the docs.
+- **AgOpenGPS** does the actual work: guidance, autosteer, section control and
+  mapping. It's the program you use in the field.
+- **AgIO** connects AgOpenGPS to the outside world: the GNSS receiver, the
+  modules on your tractor and implement, and your RTK correction source. Once
+  it's set up, it mostly runs in the background.
 
-Now it is time to download, configure and run the software that will make
-autosteer possible!
+How they fit together with the hardware is shown on
+[Getting started](/getting-started/#how-the-parts-fit-together). To try
+AgOpenGPS without any hardware, you only need to
+[install](/software/setup/install/) it and use its simulator.
 
-If you are in a hurry, you should watch the quickstart 'setup' video here:
-https://www.youtube.com/watch?v=WiyDXU-lgrM
-
-### Contents
+This section has step-by-step guides under **Setup**, reference pages that
+describe every screen and dialog of **AgIO** and **AgOpenGPS**, and help with
+common problems under **Troubleshooting**.
