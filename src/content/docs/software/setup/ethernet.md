@@ -111,7 +111,7 @@ the same window.
 
 1. In AgIO, make sure you use a profile of your own, not the default profile.
    Otherwise AgIO asks you to choose or create one first (see **Profiles**
-   under [Menus](/software/agio-orientation/#menus)).
+   under [Settings Menu](/software/agio-orientation/#settings-menu)).
 2. Tap the network icon in the **Connections** area of the
    [main window](/software/agio-orientation/#main-display). While UDP is off,
    AgIO shows **Off** above it.
@@ -152,7 +152,7 @@ subnet, and shows:
 ![The Ethernet Configuration dialog when everything works, with the adapter 192.168.5.10, the modules found by the scan, the subnet 192.168.5 they reported and the green Current Subnet marked](./img/agio-ethernet-scan.png)
 
 All fields are described under
-[Ethernet (UDP) Setup Dialog](/software/agio-orientation/#ethernet-udp-setup-dialog).
+[Ethernet (UDP) Setup Dialog](/software/agio-orientation/connections/#ethernet-udp-setup-dialog).
 
 ## If it doesn't work
 
@@ -187,7 +187,7 @@ the subnet under **Enter New Subnet Address** yourself and tap **Set Subnet**.
   all cables are plugged in.
 - In the list of adapters on the left, check that the adapter with 192.168.5.10
   is **Up**. Tap **Filter** to show the adapters that are down, too.
-- Open the [UDP Monitor](/software/agio-orientation/udp-monitor/) to see which
+- Open the [UDP Monitor](/software/agio-orientation/monitors/#udp-monitor) to see which
   messages arrive.
 
 ### The icon of a module you don't have stays red
