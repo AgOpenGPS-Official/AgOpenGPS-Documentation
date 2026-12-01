@@ -2,7 +2,7 @@
 title: 'Ethernet Setup'
 description: 'Give the tablet a fixed IP address and switch on UDP in AgIO, so it can talk to your modules over Ethernet.'
 sidebar:
-  order: 2
+  order: 4
 ---
 
 _Checked against AgIO 6.8.6._
