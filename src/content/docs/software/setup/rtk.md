@@ -2,7 +2,7 @@
 title: 'RTK Setup'
 description: 'Choose an RTK correction source and connect AgIO to it, so your GNSS receiver reaches centimetre accuracy.'
 sidebar:
-  order: 3
+  order: 5
 ---
 
 _Checked against AgIO 6.8.6._
