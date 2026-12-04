@@ -52,7 +52,7 @@ radio modem is connected over a serial port or USB cable. Both ends must use
 the same baud rate, otherwise the data arrives as unreadable characters or not
 at all. Modules connected over Ethernet don't have a baud rate.
 
-_See also: [Serial/COM ports](/hardware/faq/serial-com-ports/),
+_See also: [The USB connection drops](/troubleshooting/#the-usb-connection-drops),
 [Serial Monitor](/software/agio-orientation/monitors/#serial-monitor)._
 
 ### Firmware

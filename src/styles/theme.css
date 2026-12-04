@@ -198,6 +198,14 @@ starlight-theme-select:has(option[value='auto']:checked) .label-icon {
   background: var(--sl-color-gray-6);
 }
 
+/* Quotes: green bar and a faint background, so they stand out from the text */
+.sl-markdown-content blockquote:not(:where(.not-content *)) {
+  border-inline-start: 3px solid var(--sl-color-accent);
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: var(--sl-color-gray-6);
+  padding: 0.75rem 1rem;
+}
+
 /* Tap-friendly link targets on tablets in the cab */
 .pagination-links a {
   border-radius: 0.5rem;
