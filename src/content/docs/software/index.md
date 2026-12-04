@@ -18,5 +18,5 @@ AgOpenGPS without any hardware, you only need to
 [install](/software/setup/install/) it and use its simulator.
 
 This section has step-by-step guides under **Setup**, reference pages that
-describe every screen and dialog of **AgIO** and **AgOpenGPS**, and help with
-common problems under **Troubleshooting**.
+describe every screen and dialog of **AgIO** and **AgOpenGPS**. For common
+problems, see [Troubleshooting](/troubleshooting/).
