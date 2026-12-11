@@ -1,7 +1,7 @@
 ---
 title: 'AIO v4.x issues and fixes'
 sidebar:
-  order: 2
+  order: 9
 ---
 
 **These fixed are for v4.1 STD / Standard only**

@@ -1,7 +1,7 @@
 ---
 title: 'Assembling the board'
 sidebar:
-  order: 1
+  order: 3
 ---
 
 ## PCB CONFIGURATION

@@ -48,4 +48,4 @@ Sample Danfoss plug guide, but check with your module!!
 
 ![image](./img/danfoss-pinout.png)
 
-You can find the 4-pin connector on the [Connectors](/hardware/other-components/connectors/) page
+You can find the 4-pin connector on the [Connectors](/hardware/components/connectors/) page

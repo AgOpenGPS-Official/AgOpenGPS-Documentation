@@ -1,7 +1,7 @@
 ---
 title: 'Networking'
 sidebar:
-  order: 9
+  order: 6
 ---
 
 #### Message formats

@@ -2,7 +2,7 @@
 title: 'Steering Options'
 description: 'Overview of all steering options available for AgOpenGPS. Helps determine which steering solution (CANBUS, hydraulic, Keya motor, DIY motor, etc.) is suitable for your tractor, with links to relevant hardware and guides.'
 sidebar:
-  order: 5
+  order: 2
 childList: true
 ---
 
@@ -41,10 +41,10 @@ For this, you will want the CANBUS (aka "Tony's board") PCB. The board is
 self-assembly. It's pretty easy to do, but if you're not keen, ask in the forum
 or the telegram channel for help. The information for how to build the board is
 [here](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB). You
-will also need the [Teensy](/hardware/other-components/teensy-4-1/), the
-[F9P (micro is recommended)](/hardware/other-components/gps-modules-standard-or-micro/), an
-[antenna](/hardware/other-components/choosing-an-antenna/) and the
-[BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
+will also need the [Teensy](/hardware/components/teensy-4-1/), the
+[F9P (micro is recommended)](/hardware/components/gps-modules-standard-or-micro/), an
+[antenna](/hardware/components/choosing-an-antenna/) and the
+[BNO085](/hardware/components/imu-inertial-measurement-unit/)
 
 ---
 
@@ -53,13 +53,13 @@ will also need the [Teensy](/hardware/other-components/teensy-4-1/), the
 For this, you will want the standard (All-in-one 4.x)
 [PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
 ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/other-components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/other-components/gps-modules-standard-or-micro/),
-an [antenna](/hardware/other-components/choosing-an-antenna/), a
-[Cytron](/hardware/other-components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/other-components/wheel-angle-sensor/) (if you can't use the
+[Teensy](/hardware/components/teensy-4-1/), the
+[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+an [antenna](/hardware/components/choosing-an-antenna/), a
+[Cytron](/hardware/components/cytron-motor-driver/), a
+[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
 one on the tractor) and the
-[BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
+[BNO085](/hardware/components/imu-inertial-measurement-unit/)
 
 ---
 
@@ -68,13 +68,13 @@ one on the tractor) and the
 For this, you will want the standard (All-in-one 4.x)
 [PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
 ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/other-components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/other-components/gps-modules-standard-or-micro/),
-an [antenna](/hardware/other-components/choosing-an-antenna/), a
-[Cytron](/hardware/other-components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/other-components/wheel-angle-sensor/) (if you can't use the
+[Teensy](/hardware/components/teensy-4-1/), the
+[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+an [antenna](/hardware/components/choosing-an-antenna/), a
+[Cytron](/hardware/components/cytron-motor-driver/), a
+[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
 one on the tractor), the [Keya motorised wheel](/hardware/steering-options/keya-motor/) and the
-[BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
+[BNO085](/hardware/components/imu-inertial-measurement-unit/)
 
 ---
 
@@ -83,13 +83,13 @@ one on the tractor), the [Keya motorised wheel](/hardware/steering-options/keya-
 For this, you will want the standard (All-in-one 4.x)
 [PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
 ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/other-components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/other-components/gps-modules-standard-or-micro/),
-an [antenna](/hardware/other-components/choosing-an-antenna/), a
-[Cytron](/hardware/other-components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/other-components/wheel-angle-sensor/) (if you can't use the
+[Teensy](/hardware/components/teensy-4-1/), the
+[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+an [antenna](/hardware/components/choosing-an-antenna/), a
+[Cytron](/hardware/components/cytron-motor-driver/), a
+[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
 one on the tractor), the [Hydraulic block](/hardware/steering-options/hydraulic-valve/)
-and the [BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
+and the [BNO085](/hardware/components/imu-inertial-measurement-unit/)
 
 ---
 
@@ -98,10 +98,10 @@ and the [BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
 For this, you will want the standard (All-in-one 4.x)
 [PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
 ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/other-components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/other-components/gps-modules-standard-or-micro/),
-an [antenna](/hardware/other-components/choosing-an-antenna/), a
-[Cytron](/hardware/other-components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/other-components/wheel-angle-sensor/) (if you can't use the
+[Teensy](/hardware/components/teensy-4-1/), the
+[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+an [antenna](/hardware/components/choosing-an-antenna/), a
+[Cytron](/hardware/components/cytron-motor-driver/), a
+[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
 one on the tractor), the [motor](/hardware/steering-options/diy-motor/) and the
-[BNO085](/hardware/other-components/imu-inertial-measurement-unit/)
+[BNO085](/hardware/components/imu-inertial-measurement-unit/)
