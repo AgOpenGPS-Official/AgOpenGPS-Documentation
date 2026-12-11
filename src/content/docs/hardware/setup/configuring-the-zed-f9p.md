@@ -5,141 +5,177 @@ sidebar:
   order: 1
 ---
 
-## AOG-Configomatic method
+_Checked against AOG-Configomatic 2.0.0.41._
 
-**Make life easy by using the AOG-Config-O-Matic! Get it here!**
+A new ZED-F9P receiver needs the right firmware and a configuration before it
+sends what AgOpenGPS needs. This page shows how to load both with
+AOG-Configomatic, a small Windows tool from the community, or with U-Center,
+u-blox's own tool.
 
-**https://github.com/lansalot/AOGConfigOMatic/releases**
+:::caution[Firmware 1.13 only]
+The configurations are made for firmware 1.13. Don't use a newer version: with
+1.32, users found the roll unstable with two antennas.
+:::
 
----
+## Before you start
 
-## U-Center method
+- If the receiver goes on a board, check the board first, as described in
+  [Electrical testing and validation](/hardware/boards/all-in-one-boards/electrical-testing-and-validation/).
+- Always connect an antenna to the receiver before you power it up.
+- With two receivers (dual antenna), configure them one at a time, and mark
+  which one goes into the left socket and which into the right. Seen with the
+  antenna connectors at the front, the board has a left and a right socket.
+  The two receivers get different configurations.
 
-If you want to do it the hard way (or if the above way fails..)
+How you connect the receiver to the PC depends on its type:
 
-### Prepare for flashing
+- **Standard receivers** have their own USB jacks. Use the one at the front,
+  next to the antenna connector, not the one at the back. You don't need the
+  board for these.
+- **Micro receivers** sit on the board, which needs 12 V to power them. Connect
+  the PC to the board's micro USB jack for that receiver.
 
-So, you've a selection of expensive hardware in front of you - what next?
+![A micro F9P receiver in the right socket of the board, with an antenna and a USB cable connected](./img/f9p-connections.png)
 
-Well, before you plug them in, you did do those board checks first, as mentioned
-[here](https://discourse.agopengps.com/t/all-in-one-pcb/10444/233) ?
+## Configure the receiver with AOG-Configomatic
 
-First, get the firmware and configuration files
-[here](https://github.com/AgOpenGPS-Official/Boards/tree/main/Ublox%20F9P), so
-go grab them (you can get them all in one zip file
-[here](https://github.com/AgOpenGPS-Official/Boards/archive/refs/heads/main.zip).
+Download the latest release of
+[AOG-Configomatic](https://github.com/lansalot/AOGConfigOMatic/releases),
+connect the receiver to the PC, and start AOG-Configomatic. Then follow these
+steps. The numbers in the screenshot are the step numbers.
 
-Unzip them, the 4 text files are the configuration you upload to the F9Ps, and
-the .bin file is the firmware.
+![The Ublox tab of AOG-Configomatic, with the buttons and options for steps 1 to 6 marked](./img/aog-configomatic-ublox.png)
 
-![image](./img/f9p-configuration-files.png)
+1. Choose the **Ublox** tab.
+2. Click **Rescan Ports** and select the receiver's port under **Serial
+   ports**. If you're not sure which one it is, unplug the receiver, click
+   **Rescan Ports** and see which port disappears.
+3. Click **Connect**. At the top right, AOG-Configomatic shows the receiver's
+   firmware version and either `Correct firmware version` (1.13) or
+   `Incorrect fw version`. If the version is incorrect, go on with step 4,
+   otherwise skip to step 5.
+4. Click **Flash firmware** and confirm with **Yes**. Don't unplug the receiver
+   until the message area shows `Flashing F9P firmware complete`. This takes a
+   while. Then click **Connect** again and check that the firmware is now
+   correct.
+5. Choose the configuration:
+   - **Single** for a single antenna.
+   - **Dual - Right - Position** for the receiver in the right socket, with two
+     antennas.
+   - **Dual - Left - RelPos** for the receiver in the left socket, with two
+     antennas.
+6. Click **Configure F9P** and wait until the message area shows
+   `Configuring receiver done`. The configuration is stored in the receiver, so
+   you don't need to save it separately.
 
-### Flash in U-Center
+With two receivers, click **Disconnect** and connect the other receiver. With
+micro receivers, power the board down and unplug the USB cable before you swap
+them. Then repeat from step 2 with the other dual configuration, and set the
+antenna offset in AgOpenGPS for the right antenna, which gives the position
+(see
+[Configuration › Antenna](/software/agopengps-orientation/configuration/#antenna)).
 
-Follow this
-[ArduSimple Guide](https://www.ardusimple.com/zed-f9p-firmware-update-with-simplertk2b/)
-(except step 1, you already have the firmware) on how to perform a firmware
-upgrade, for which you'll need
-[U-Center v22.07](https://content.u-blox.com/sites/default/files/2022-09/u-centersetup_v22.07.zip)
-installed on your PC. U-Center might need .NET environments. Brute force
-[all-in-one installer](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/)
+### Check that it works
 
-- [MSVCR120.dll fix](https://aka.ms/highdpimfc2013x86enu)
-- [MSVCR140.ddl fix](https://aka.ms/vs/17/release/vc_redist.x86.exe)
+While AOG-Configomatic is connected, the message area shows what the receiver
+sends. With **Single** or **Dual - Right - Position**, you see lines starting
+with `NMEA:`. With **Dual - Left - RelPos**, the receiver sends binary messages,
+which show as `RELPOS message received (binary, not displayed)`.
 
-### Common mistakes
+### If it doesn't work
 
-There are two common mistakes that you can easily avoid:
+- `Please select a COM port`: select the receiver's port under **Serial ports**
+  before you click **Connect**.
+- `Error opening serial port - make sure anything using it (U-Center?) is closed!`:
+  another program, such as U-Center or AgIO, is using the port. Close it and
+  click **Connect** again.
+- `No messages received - trying Xbee mode!`: AOG-Configomatic didn't get any
+  data from the port and tries again at a slower speed. Check that you selected
+  the right port and that the receiver has power.
+- `Firmware MUST be version 1.13. Please flash it first.`: flash the firmware as
+  in step 4 before you configure the receiver.
+- `Serial port is not open - please Connect`: click **Connect** first.
+- `Too many errors, aborting` or `Error sending configuration to receiver`:
+  the configuration didn't reach the receiver. Click **Disconnect** and repeat
+  from step 2.
 
-- **Always use 460,000 [baud rate](/glossary/#baud-rate).**
-- **Always Save Config.**
+## Configure the receiver with U-Center
 
-### Connecting the F9P to PC
+If AOG-Configomatic doesn't work for you, you can do the same with U-Center.
+You need:
 
-If you're using the **Micro F9Ps**, the Ag board will need 12V to power it up,
-and use the micro USB jacks to connect to your PC _one at a time!_
+- [U-Center v22.07](https://content.u-blox.com/sites/default/files/2022-09/u-centersetup_v22.07.zip).
+  If U-Center doesn't start because a `.dll` file is missing, install
+  Microsoft's
+  [Visual C++ 2013 runtime](https://aka.ms/highdpimfc2013x86enu) and
+  [Visual C++ 2015–2022 runtime](https://aka.ms/vs/17/release/vc_redist.x86.exe).
+- The firmware and configuration files from the
+  [Ublox F9P folder](https://github.com/AgOpenGPS-Official/Boards/tree/main/Ublox%20F9P)
+  of the Boards repository (or all of the repository as a
+  [zip file](https://github.com/AgOpenGPS-Official/Boards/archive/refs/heads/main.zip)).
+  The `.bin` file is the firmware 1.13, and the `.txt` files are the
+  configurations.
 
-If you're using the **Standard F9Ps** that have the USB jack on, use the jack at
-the FRONT next to the antenna connector, not the one at the rear. You can flash
-the standard ones direct with your PC, you do not need them plugged into the
-board.
+### Connect to the receiver
 
-On the board, and looking at them from the point of "antenna jack at the front",
-you'll have a LEFT and a RIGHT socket. Plug one of the Micro F9Ps in and And
-PLUG an antenna in, don't power up the F9P without one. Remember, Micros are
-powered by the board. It doesn't matter which port you use to flash the
-firmware/config, but don't get them mixed up afterwards. Note which is which.
+Connect the receiver to the PC and open U-Center. In the menus at the top left,
+choose the receiver's COM port and a [baud rate](/glossary/#baud-rate) of
+**460800**. If you're not sure which port it is, try them one after the other
+until U-Center connects.
 
-![image](./img/f9p-connections.png)
+![The connection menu in U-Center, with the COM ports](./img/u-center-port.png)![The baud rate menu in U-Center, with 460800 selected](./img/u-center-baud.png)
 
-Open U-Center, and connect to your F9P (there should only be one) and it will
-have picked a COM port number (this is why you do one at a time); In the top
-left menus, find that COM port and pick a speed of **460800**.
-![image](./img/u-center-port.png)![image](./img/u-center-baud.png)
+### Update the firmware
 
-If you have multiple COM ports you might need to keep trying util it connects
-successfully to the GPS receiver.
+Choose **Tools** › **Firmware Update**. Under **Firmware image**, select the
+[firmware 1.13](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/UBX_F9_100_HPG113.7e6e899c5597acddf2f5f2f70fdf5fbe.bin),
+switch on **Use this baudrate for update** with **460800**, and click **Go**
+at the bottom left. After a minute or two, if there's no error message, the
+firmware is updated. The
+[ArduSimple guide](https://www.ardusimple.com/zed-f9p-firmware-update-with-simplertk2b/)
+shows the firmware update in more detail (skip its step 1, you already have the
+firmware). The screenshot shows an older firmware file.
 
-### Upgrading the firmware
+![The Firmware Update Utility in U-Center, with the firmware image and Use this baudrate for update set to 460800](./img/u-center-firmware-update.png)
 
-Download the latest firmware:
+### Load the configuration
 
-- [v1.32 for single](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/UBX_F9_100_HPG113.7e6e899c5597acddf2f5f2f70fdf5fbe.bin)
-- [v1.13 for dual](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/UBX_F9_100_HPG132.df73486d99374142f3aabf79b7178f48.bin)
+Choose **Tools** › **Receiver Configuration**.
 
-Connect to your receiver.
+![The Tools menu in U-Center, with Receiver Configuration](./img/u-center-menu-receiver-configuration.png)
 
-Tools -> Firmware Update
+Click the **...** button next to **Configuration file** and select the file for
+this receiver:
 
-Choose Baud Rate of 460,000 ![image](./img/u-center-firmware-update.png)
+- [1.13 SingleAntennaRover.txt](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/1.13%20SingleAntennaRover.txt)
+  for a single antenna.
+- [1.13 DualAntennaHeading_RelPos-Left.txt](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/1.13%20DualAntennaHeading_RelPos-Left.txt)
+  for the receiver in the left socket, with two antennas.
+- [1.13 DualAntennaPosition_GGA VTG RTCM-Right.txt](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/1.13%20DualAntennaPosition_GGA%20VTG%20RTCM-Right.txt)
+  for the receiver in the right socket, with two antennas.
 
-Hit Go! at the bottom left wait a minute or two and if there's no error message
-you're good.
+Then click **Transfer file -> GNSS**. The screenshot shows an older
+configuration file.
 
-### Understanding the configuration files
+![The Load/Save Receiver Configuration dialog in U-Center, with the button to choose the configuration file and Transfer file -> GNSS](./img/u-center-transfer-file.png)
 
-These GPS modules can be used for multiple purposes. There are some
-configuration files to assist you. Choose the files according to your needs:
+When the transfer is done, store the configuration in the receiver: choose
+**Receiver** › **Action** › **Save Config**. Alternatively, choose **View** ›
+**Messages View**, open **UBX** › **CFG (Config)** › **CFG (Configuration)**,
+select **Save current configuration** and all the devices, and click **Send**
+at the bottom left.
 
-- SingleAntenna -> use this when you have only 1 GPS receiver in your system
-  (with or without the AIO board)
-- DualAntenna -> use these when you have 2 GPS receiver in your system. Don't
-  forget to OFFSET the GPS antenna in AgOpenGPS as 1 antenna is used for the
-  position and the other is for the heading/roll to act like the IMU in single
-  antenna config. Make sure you don't mix up the antennas when installing them
-  on the board. 1.32 firmware has some issues. Roll is not stable it can only do
-  8Hz so we recommend using 1.13 for Dual. And don't forget to configure the
-  offset for your antenna in AgOpenGPS!
-- RadioBaseStation -> use this for the RTK base station
+![The Messages view in U-Center, with Save current configuration selected for all devices and the Send button](./img/u-center-save-config.png)
 
-### Configuration details
+With two receivers, connect the other receiver. With micro receivers, power the
+board down and unplug the USB cable before you swap them. Then repeat from
+[Connect to the receiver](#connect-to-the-receiver) with the other dual
+configuration, and set the antenna offset in AgOpenGPS for
+the right antenna, which gives the position (see
+[Configuration › Antenna](/software/agopengps-orientation/configuration/#antenna)).
 
-Open Tools, Receiver Configuration,
-
-![image](./img/u-center-menu-receiver-configuration.png)
-
-and pick your file
-
-- For single:
-  [1.13 SingleAntennaRover.txt](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/1.13%20SingleAntennaRover.txt)
-- For dual left socket we need
-  [1.13 DualAntennaHeading_RelPos-Left.txt](https://github.com/AgOpenGPS-Official/Boards/blob/main/Ublox%20F9P/1.13%20DualAntennaHeading_RelPos-Left.txt)
-
-Then click "Transfer File -> GNSS".
-
-![image](./img/u-center-transfer-file.png)
-
-Once that's done, go to Receiver -> Action -> Save Config and SAVE IT!
-Alternatively you can do View -> Messages View and SAVE IT! This will be the F9P
-that will end up in your left-hand socket.
-
-![image](./img/u-center-save-config.png)
-
-For single board you'll all set. For Dual board: power the board down,
-disconnect USB and put the other one in, reconnect USB, power up the board.
-
-Follow the same procedure and this time for Right receiver pick
-[1.13 DualAntennaPosition_GGA VTG RTCM-Right.txt](https://github.com/AgOpenGPS-Official/Boards/raw/refs/heads/main/Ublox%20F9P/1.13%20DualAntennaPosition_GGA%20VTG%20RTCM-Right.txt)
-This will be the F9P going in the right-hand socket.
-
-As above, save.
+:::note[RTK base station]
+The folder also has a configuration for an RTK base station,
+`1.32 RadioBaseStation.txt`. It is meant for firmware 1.32, which isn't in the
+folder.
+:::
