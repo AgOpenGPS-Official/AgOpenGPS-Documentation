@@ -21,6 +21,11 @@ you can find the discourse threads here:
 - V2.x: https://discourse.agopengps.com/t/all-in-one-pcb/10444
 - v4 micro: https://discourse.agopengps.com/t/v4-all-in-one-pcb/12313
 
+Known problems and their fixes:
+[v2.x issues and fixes](/hardware/boards/all-in-one-boards/v2-issues-and-fixes/)
+and
+[v4.x issues and fixes](/hardware/boards/all-in-one-boards/v4-issues-and-fixes/).
+
 ## Ordering/Building your PCB
 
 We use the JCLPCB service to manufacture our PCBs, but you can use another
