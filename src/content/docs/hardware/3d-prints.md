@@ -1,5 +1,6 @@
 ---
 title: '3D prints and designs'
+description: 'Printable brackets, mounts and enclosures.'
 sidebar:
   order: 7
 ---

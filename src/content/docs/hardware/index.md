@@ -1,10 +1,15 @@
 ---
 title: 'Hardware'
+description: 'The parts for AgOpenGPS, the boards that connect them, and how to configure them.'
 childList: true
 ---
 
-Welcome to the AgOpenGPS hardware documentation. This section contains all the
-information you need to build the physical components of your autosteer system -
-from choosing the right components to installing the kit on your tractor.
+This section covers the hardware for AgOpenGPS: the parts, the boards that
+connect them, and how to configure them. The order to do things in is described
+in [From download to first drive](/getting-started/#from-download-to-first-drive)
+in Getting started, and what to buy in the
+[Hardware quickstart](/hardware/hardware-quickstart-guide/).
 
-## Hardware Documentation Contents
+You choose your parts under **Steering options** and **Components**, build the
+board under **Boards**, and configure it under **Setup**. The other pages are
+for reference.

@@ -1,5 +1,6 @@
 ---
 title: 'Suppliers and scammers'
+description: 'Sellers with a good reputation in the community, and sellers to avoid.'
 sidebar:
   order: 8
 ---

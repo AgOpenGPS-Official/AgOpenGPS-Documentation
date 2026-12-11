@@ -1,5 +1,6 @@
 ---
 title: 'Networking'
+description: 'The messages between AgIO and the modules, for building or debugging your own modules.'
 sidebar:
   order: 6
 ---
