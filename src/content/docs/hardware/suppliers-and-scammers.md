@@ -1,7 +1,7 @@
 ---
 title: 'Suppliers and scammers'
 sidebar:
-  order: 12
+  order: 8
 ---
 
 ## Suppliers ✅

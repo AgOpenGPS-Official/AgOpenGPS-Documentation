@@ -2,17 +2,17 @@
 title: 'AIO other pieces'
 sidebar:
   label: 'Other pieces to be able to assemble'
-  order: 1
+  order: 2
 ---
 
 So you've ordered your AIO board but want to fully assemble it.
 
 The main pieces will likely be:
 
-- [Teensy 4.1 a.k.a the brain of the board](/hardware/other-components/teensy-4-1/)
-- [IMU for roll compensation](/hardware/other-components/imu-inertial-measurement-unit/)
-- [GNSS / GPS - ZED-F9P](/hardware/other-components/gps-modules-standard-or-micro/)
-- [Cytron MD13S driver](/hardware/other-components/cytron-motor-driver/)
+- [Teensy 4.1 a.k.a the brain of the board](/hardware/components/teensy-4-1/)
+- [IMU for roll compensation](/hardware/components/imu-inertial-measurement-unit/)
+- [GNSS / GPS - ZED-F9P](/hardware/components/gps-modules-standard-or-micro/)
+- [Cytron MD13S driver](/hardware/components/cytron-motor-driver/)
 
 You'll likely also need:
 

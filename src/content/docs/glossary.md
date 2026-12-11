@@ -62,8 +62,8 @@ Loading it onto the board is called flashing. The Teensy on your board needs
 the AgOpenGPS firmware for that board, and the GNSS receiver needs its maker's
 firmware and a configuration file.
 
-_See also: [Configuring the Teensy](/hardware/boards/configuring-boards/configuring-the-teensy/),
-[Configuring the F9P](/hardware/boards/configuring-boards/configuring-the-zed-f9p/)._
+_See also: [Configuring the Teensy](/hardware/setup/configuring-the-teensy/),
+[Configuring the F9P](/hardware/setup/configuring-the-zed-f9p/)._
 
 ### Module
 
@@ -90,7 +90,7 @@ its configuration.
 NMEA 2000, which comes up with CAN bus, is something different: a CAN bus
 network for boats.
 
-_See also: [Configuring the F9P](/hardware/boards/configuring-boards/configuring-the-zed-f9p/),
+_See also: [Configuring the F9P](/hardware/setup/configuring-the-zed-f9p/),
 [Serial Monitor](/software/agio-orientation/monitors/#serial-monitor),
 [UDP Monitor](/software/agio-orientation/monitors/#udp-monitor)._
 
@@ -114,4 +114,4 @@ AgOpenGPS steering settings, PWM shows how hard the motor is driven, and you
 set the most and the least power it gets.
 
 _See also: [Auto Steer](/software/agopengps-orientation/auto-steer/#gain),
-[Cytron motor driver](/hardware/other-components/cytron-motor-driver/)._
+[Cytron motor driver](/hardware/components/cytron-motor-driver/)._

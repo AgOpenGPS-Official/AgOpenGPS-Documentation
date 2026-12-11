@@ -17,7 +17,7 @@ you just want to try it.
 
 A Windows 10 or 11 computer or tablet with an Intel or AMD processor. Android
 and ARM tablets don't work. See
-[Windows tablet](/hardware/other-components/tablet/).
+[Windows tablet](/hardware/components/tablet/).
 
 :::note[Video]{icon="youtube"}
 The first three minutes of a
@@ -147,7 +147,7 @@ are kept outside the program folder; see
 - **This app can't run on your PC:** AgOpenGPS needs 64-bit Windows. Check
   **System type** under Settings → System → About; some older tablets have
   32-bit Windows. On those, current versions of AgOpenGPS don't run; see
-  [Windows tablet](/hardware/other-components/tablet/) for choosing another
+  [Windows tablet](/hardware/components/tablet/) for choosing another
   one.
 - **AgOpenGPS doesn't start on an old Windows 10:** update Windows. AgOpenGPS
   needs .NET Framework 4.8, which is part of Windows 10 from version 1903.

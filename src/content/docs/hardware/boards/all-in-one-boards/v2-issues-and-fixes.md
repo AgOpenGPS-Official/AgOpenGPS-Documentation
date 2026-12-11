@@ -1,7 +1,7 @@
 ---
 title: 'AIO v2.x issues and fixes'
 sidebar:
-  order: 1
+  order: 8
 ---
 
 This page will aim to collect all the issues / fixes / improvements one can do

@@ -2,7 +2,7 @@
 title: 'AIO Board Pinout'
 sidebar:
   label: 'Ampseal 23 pinout'
-  order: 2
+  order: 6
 ---
 
 So, you'll be needing some Ampseal connectors. Please note that ground pins of

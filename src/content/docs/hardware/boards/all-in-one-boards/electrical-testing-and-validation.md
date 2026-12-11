@@ -1,7 +1,7 @@
 ---
 title: 'Electrical testing and validation'
 sidebar:
-  order: 2
+  order: 4
 ---
 
 ## Tools needed

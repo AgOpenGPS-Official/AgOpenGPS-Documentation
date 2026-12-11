@@ -1,7 +1,7 @@
 ---
 title: '3D prints and designs'
 sidebar:
-  order: 11
+  order: 7
 ---
 
 ## Introduction

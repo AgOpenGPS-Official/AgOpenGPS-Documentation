@@ -66,10 +66,10 @@ Section control and rate control need extra boards on the implement side. See
    steer-ready tractors. This depends most on your machine. See
    [Steering options](/hardware/steering-options/).
 3. **One antenna or two.** A single antenna with an
-   [IMU](/hardware/other-components/imu-inertial-measurement-unit/) works well
+   [IMU](/hardware/components/imu-inertial-measurement-unit/) works well
    for most people. Two antennas measure heading and roll directly and have
    advantages at very low speeds. See
-   [GNSS modules](/hardware/other-components/gps-modules-standard-or-micro/).
+   [GNSS modules](/hardware/components/gps-modules-standard-or-micro/).
 4. **Where your RTK corrections come from.** For centimetre accuracy, the
    receiver needs a correction signal from a nearby base station: a public or
    commercial service, a free community network, or a base station you build
@@ -89,12 +89,12 @@ tablet.
 For guidance you need:
 
 - **GNSS receiver and antenna:** the
-  [receiver](/hardware/other-components/gps-modules-standard-or-micro/) works
+  [receiver](/hardware/components/gps-modules-standard-or-micro/) works
   out where the tractor is, from the roof-mounted
-  [antenna](/hardware/other-components/choosing-an-antenna/).
+  [antenna](/hardware/components/choosing-an-antenna/).
 - **Windows tablet:** runs AgOpenGPS. It must be a Windows tablet with an Intel
   or AMD processor; Android and ARM tablets don't work. See
-  [Windows tablet](/hardware/other-components/tablet/).
+  [Windows tablet](/hardware/components/tablet/).
 - **AgOpenGPS and AgIO:** AgIO talks to the hardware, AgOpenGPS does the
   guidance. See [Software](/software/).
 - **RTK corrections** _(optional but recommended)_: AgIO fetches them over the
@@ -103,13 +103,13 @@ For guidance you need:
 For autosteer you add:
 
 - **All-in-one board:** the control board that connects the receiver, sensors
-  and steering actuator, with a [Teensy](/hardware/other-components/teensy-4-1/)
+  and steering actuator, with a [Teensy](/hardware/components/teensy-4-1/)
   microcontroller as its brain. Newcomers usually build the
   [current all-in-one board, v4.5](/hardware/boards/all-in-one-boards/).
 - **Wheel angle sensor:** tells the board which way the front wheels point. See
-  [Wheel angle sensor](/hardware/other-components/wheel-angle-sensor/).
+  [Wheel angle sensor](/hardware/components/wheel-angle-sensor/).
 - **Steering actuator:** a motor or valve that turns the wheels, with a
-  [motor driver](/hardware/other-components/cytron-motor-driver/) where needed.
+  [motor driver](/hardware/components/cytron-motor-driver/) where needed.
   See [Steering options](/hardware/steering-options/).
 - **IMU or second antenna:** measures roll, so the tractor stays on the line on
   slopes.
@@ -132,18 +132,18 @@ For autosteer you add:
 
 3. **Build the board.** [Assemble the board](/hardware/boards/all-in-one-boards/assembling-the-board/)
    or buy it ready-made, then
-   [test it](/hardware/boards/all-in-one-boards/assembling-the-board/electrical-testing-and-validation/)
+   [test it](/hardware/boards/all-in-one-boards/electrical-testing-and-validation/)
    before you connect anything expensive.
 
 4. **Load the firmware and configure the receiver.** Flash
-   [the Teensy](/hardware/boards/configuring-boards/configuring-the-teensy/),
+   [the Teensy](/hardware/setup/configuring-the-teensy/),
    configure
-   [the GNSS receiver](/hardware/boards/configuring-boards/configuring-the-zed-f9p/)
-   and [set up your tablet](/hardware/boards/configuring-boards/configuring-your-tablet/).
+   [the GNSS receiver](/hardware/setup/configuring-the-zed-f9p/)
+   and [set up your tablet](/software/setup/install/).
 
 5. **Install it on the tractor.** Fit the steering actuator, the wheel angle
    sensor and the antenna, and run the
-   [cabling](/hardware/other-components/cabling-and-wiring/).
+   [cabling](/hardware/components/cabling-and-wiring/).
 
 6. **Connect the software.** Get AgIO talking to the board and the receiver.
    See [AgIO orientation](/software/agio-orientation/) and

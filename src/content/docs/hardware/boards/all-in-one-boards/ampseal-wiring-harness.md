@@ -2,7 +2,7 @@
 title: 'AIO Ampseal Wiring Harness'
 sidebar:
   label: 'Ampseal-Wiring-Harness example'
-  order: 3
+  order: 7
 ---
 
 For the actual pinout see [here](/hardware/boards/all-in-one-boards/pinout/)
@@ -37,7 +37,7 @@ For this we need:
   braiding + maybe 4 and 8mm)
 
 - Connector for the
-  [wheel angle sensor](/hardware/other-components/wheel-angle-sensor/) of your choice
+  [wheel angle sensor](/hardware/components/wheel-angle-sensor/) of your choice
   take a look around at [this shop](https://www.aliexpress.com/store/5700126)
 
 ### Wiring

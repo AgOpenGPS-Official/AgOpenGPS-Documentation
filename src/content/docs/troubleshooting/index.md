@@ -37,7 +37,7 @@ can have several causes:
 ## The position shakes when standing still
 
 - Check that the F9P is updated and configured correctly, see
-  [Configuring the F9P](/hardware/boards/configuring-boards/configuring-the-zed-f9p/).
+  [Configuring the F9P](/hardware/setup/configuring-the-zed-f9p/).
 - Check the [update rate](/software/agopengps-orientation/#view-options). It
   should show 10 positions per second. If it shows only 1, the F9P isn't
   configured correctly.
@@ -61,7 +61,7 @@ The Teensy gets no valid data from the GNSS receiver, so every 10 seconds it
 tries the other GNSS port. You see this message when you watch the Teensy in the
 [Serial Monitor](/software/agio-orientation/monitors/#serial-monitor). Review
 the flashing process in
-[Configuring the F9P](/hardware/boards/configuring-boards/configuring-the-zed-f9p/)
+[Configuring the F9P](/hardware/setup/configuring-the-zed-f9p/)
 and make sure the correct configuration files are loaded.
 
 ## How to ask for help

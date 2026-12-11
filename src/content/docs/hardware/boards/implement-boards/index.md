@@ -1,6 +1,6 @@
 ---
 title: 'Implement Boards'
 sidebar:
-  order: 4
+  order: 2
 childList: true
 ---

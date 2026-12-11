@@ -55,7 +55,7 @@ Your fields, profiles and settings aren't touched.
 :::note[Firmware]
 The updater only updates AgOpenGPS and AgIO, not the firmware on your boards.
 New releases sometimes need new firmware; the release notes say so. See
-[Configuring the Teensy](/hardware/boards/configuring-boards/configuring-the-teensy/)
+[Configuring the Teensy](/hardware/setup/configuring-the-teensy/)
 for how to load it.
 :::
 
