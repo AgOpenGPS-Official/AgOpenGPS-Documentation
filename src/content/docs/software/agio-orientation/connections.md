@@ -1,5 +1,6 @@
 ---
 title: 'Connections'
+description: "The AgIO dialogs for the network adapters and the modules' subnet, and for GNSS receivers and modules on serial ports."
 sidebar:
   order: 1
 ---

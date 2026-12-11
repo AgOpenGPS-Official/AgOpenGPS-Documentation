@@ -1,5 +1,6 @@
 ---
 title: 'Auto Steer'
+description: 'The Auto Steer Configuration window: the steering modes, gains, sensors and alarms, and testing the steering by hand.'
 sidebar:
   order: 4
 ---

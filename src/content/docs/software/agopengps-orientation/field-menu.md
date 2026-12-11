@@ -1,5 +1,6 @@
 ---
 title: 'Field Menu'
+description: 'Start or open a field, and create boundaries, headlands, tram lines and more for it.'
 sidebar:
   order: 3
 ---

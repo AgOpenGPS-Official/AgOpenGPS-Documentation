@@ -1,5 +1,6 @@
 ---
 title: 'Monitors'
+description: 'The UDP Monitor and Serial Monitor in AgIO, for seeing what AgIO, the modules and the GNSS receiver send each other.'
 sidebar:
   order: 3
 ---

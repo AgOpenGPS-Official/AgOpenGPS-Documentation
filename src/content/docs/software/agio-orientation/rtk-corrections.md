@@ -1,5 +1,6 @@
 ---
 title: 'RTK Corrections'
+description: 'The AgIO settings for RTK corrections from the internet (NTRIP), a radio modem or a serial port.'
 sidebar:
   order: 2
 ---
