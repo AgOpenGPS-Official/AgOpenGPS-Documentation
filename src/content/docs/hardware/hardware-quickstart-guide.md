@@ -1,5 +1,6 @@
 ---
 title: 'Hardware quickstart: what to buy'
+description: 'The hardware you need for guidance, autosteer and RTK corrections.'
 sidebar:
   label: 'Hardware quickstart guide'
   order: 1
