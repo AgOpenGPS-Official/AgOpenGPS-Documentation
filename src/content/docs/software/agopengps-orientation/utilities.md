@@ -1,5 +1,6 @@
 ---
 title: 'Utilities'
+description: 'The tools menu: wizards, charts, the boundary tool, the log viewer and more.'
 sidebar:
   order: 2
 ---

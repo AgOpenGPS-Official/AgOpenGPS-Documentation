@@ -1,5 +1,6 @@
 ---
 title: 'Guidance Lines'
+description: 'Make, edit and use tracks (AB lines, curves and pivot circles), and the guidance buttons on the main screen.'
 sidebar:
   order: 5
 ---

@@ -1,5 +1,6 @@
 ---
 title: 'Configuration'
+description: 'The settings for the vehicle and tool, the data sources, U-turns, the machine module, tram lines, the display and features.'
 sidebar:
   order: 1
 ---
