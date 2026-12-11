@@ -1,5 +1,6 @@
 ---
-title: 'Machine board - full guide'
+title: 'Machine board guide'
+description: 'A full guide by Andy26 on TheFarmingForum for building a machine board for section control.'
 sidebar:
   order: 2
 ---

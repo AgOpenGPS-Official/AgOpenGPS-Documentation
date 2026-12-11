@@ -1,7 +1,7 @@
 ---
-title: 'AIO other pieces'
+title: 'Parts for the board'
+description: 'The modules that go on the board (Teensy, IMU, GNSS receiver, motor driver) and the headers, jumpers, connectors and enclosure you also need.'
 sidebar:
-  label: 'Other pieces to be able to assemble'
   order: 2
 ---
 
@@ -11,7 +11,7 @@ The main pieces will likely be:
 
 - [Teensy 4.1 a.k.a the brain of the board](/hardware/components/teensy-4-1/)
 - [IMU for roll compensation](/hardware/components/imu-inertial-measurement-unit/)
-- [GNSS / GPS - ZED-F9P](/hardware/components/gps-modules-standard-or-micro/)
+- [GNSS / GPS - ZED-F9P](/hardware/components/gnss-receivers/)
 - [Cytron MD13S driver](/hardware/components/cytron-motor-driver/)
 
 You'll likely also need:

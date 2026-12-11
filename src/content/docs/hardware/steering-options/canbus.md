@@ -1,6 +1,6 @@
 ---
 title: 'Steering via CANBUS'
-description: 'Comprehensive guide to steering via CANBUS. Explains how to interface with tractor CAN systems, required hardware, configuration steps, and specific notes for various tractor brands.'
+description: 'Steering a steer-ready tractor over CANBUS: the CANBUS board and parts, notes for Case/New Holland, Massey Ferguson, Fendt, Challenger, Claas and Valtra, and what it takes to engage.'
 sidebar:
   label: 'CANBUS'
   order: 10

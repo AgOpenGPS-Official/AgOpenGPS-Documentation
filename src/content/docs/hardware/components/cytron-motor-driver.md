@@ -1,7 +1,7 @@
 ---
-title: 'Cytron motor driver'
+title: 'Cytron MD13S motor driver'
+description: 'The motor driver between the board and a DIY steering motor or add-on hydraulic valve: when you need it, the freewheel mod and where to buy it.'
 sidebar:
-  label: 'Cytron MD13S driver'
   order: 7
 ---
 

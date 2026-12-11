@@ -1,7 +1,7 @@
 ---
-title: 'AIO Board Pinout'
+title: 'Ampseal pinout'
+description: 'What connects to which pin of the 23-pin Ampseal connector.'
 sidebar:
-  label: 'Ampseal 23 pinout'
   order: 6
 ---
 

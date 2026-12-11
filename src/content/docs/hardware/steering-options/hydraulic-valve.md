@@ -1,6 +1,6 @@
 ---
 title: 'Steering with hydraulic valve'
-description: 'Detailed instructions for setting up steering using a hydraulic valve. Covers valve selection, installation, wiring, sensor options, and configuration for different tractor hydraulic systems.'
+description: 'Steering with an add-on hydraulic valve block: choosing an open-centre or load-sensing valve for your tractor, wiring, the pressure or turn sensor, and starting settings.'
 sidebar:
   label: 'Hydraulic valve'
   order: 8

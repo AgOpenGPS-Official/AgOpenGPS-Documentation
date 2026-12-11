@@ -1,7 +1,7 @@
 ---
-title: 'Configuring the Ardusimple F9P (a.k.a U-Blox ZED-F9P GPS Receiver)'
+title: 'Configuring the F9P'
+description: 'Updating the firmware and loading the configuration onto the ZED-F9P receiver, with AOG-Configomatic or U-Center.'
 sidebar:
-  label: 'Configuring the F9P'
   order: 1
 ---
 

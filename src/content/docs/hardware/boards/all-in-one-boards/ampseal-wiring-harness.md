@@ -1,7 +1,7 @@
 ---
-title: 'AIO Ampseal Wiring Harness'
+title: 'Ampseal wiring harness'
+description: 'Building a wiring harness for the Ampseal connector: shopping list, assembly and checks.'
 sidebar:
-  label: 'Ampseal-Wiring-Harness example'
   order: 7
 ---
 

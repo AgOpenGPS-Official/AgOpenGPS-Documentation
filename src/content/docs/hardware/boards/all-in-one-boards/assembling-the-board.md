@@ -1,5 +1,6 @@
 ---
 title: 'Assembling the board'
+description: 'Setting the board for a 12 V or 24 V motor or for valves, and which slot the receiver goes in for a single antenna.'
 sidebar:
   order: 3
 ---

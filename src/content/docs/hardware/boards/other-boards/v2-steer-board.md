@@ -1,7 +1,7 @@
 ---
-title: 'Build Version 2 Steer Board'
+title: 'Steer board PCB v2'
+description: "Brian Tischler's earlier steer board: ordering the PCB and building it."
 sidebar:
-  label: 'Brians old board'
   order: 1
 ---
 

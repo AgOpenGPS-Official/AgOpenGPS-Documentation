@@ -1,5 +1,6 @@
 ---
 title: 'Reading LEDs'
+description: 'What the LEDs on the board tell you about power, Ethernet, GNSS, RTK and steering.'
 sidebar:
   order: 5
 ---

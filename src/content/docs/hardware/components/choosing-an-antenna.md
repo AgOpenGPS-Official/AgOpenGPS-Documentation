@@ -1,7 +1,7 @@
 ---
-title: 'Choosing an Antenna'
+title: 'GNSS antenna'
+description: 'Antennas that work well with AgOpenGPS, for single or dual setups.'
 sidebar:
-  label: 'GNSS Antenna'
   order: 2
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: 'Cabling and Wiring'
+description: 'Where to buy CANBUS cable.'
 sidebar:
   order: 14
 ---

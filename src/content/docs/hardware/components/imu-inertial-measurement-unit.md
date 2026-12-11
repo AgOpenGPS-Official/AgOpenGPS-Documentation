@@ -1,7 +1,7 @@
 ---
 title: 'IMU (inertial measurement unit)'
+description: 'Measures roll, so the tractor stays on the line on slopes: the BNO085 and how to mount it.'
 sidebar:
-  label: 'Inertial Measurement Unit'
   order: 4
 ---
 

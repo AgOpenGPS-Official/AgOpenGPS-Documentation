@@ -1,7 +1,7 @@
 ---
-title: 'Miscellaneous'
+title: 'Miscellaneous hardware'
+description: 'Dashboard switches, Ethernet network switches and fuse boxes.'
 sidebar:
-  label: 'Miscellaneous hardware'
   order: 15
 ---
 
