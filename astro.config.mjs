@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightImageZoom from 'starlight-image-zoom';
+import starlightLinksValidator from 'starlight-links-validator';
 import redirects from './redirects.json' with { type: 'json' };
 import { satteri } from '@astrojs/markdown-satteri';
 import baseLinks from './src/lib/satteri-base-links.mjs';
@@ -105,7 +106,7 @@ export default defineConfig({
         '@fontsource/barlow-semi-condensed/700.css',
         './src/styles/theme.css',
       ],
-      plugins: [starlightImageZoom()],
+      plugins: [starlightImageZoom(), starlightLinksValidator()],
     }),
   ],
 });
