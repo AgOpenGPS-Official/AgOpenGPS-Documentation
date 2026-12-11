@@ -1,7 +1,6 @@
 ---
-title: 'AIO Ampseal Wiring Harness'
+title: 'Ampseal wiring harness'
 sidebar:
-  label: 'Ampseal-Wiring-Harness example'
   order: 7
 ---
 

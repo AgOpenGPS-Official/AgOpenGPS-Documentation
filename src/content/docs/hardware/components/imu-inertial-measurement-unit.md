@@ -1,7 +1,6 @@
 ---
 title: 'IMU (inertial measurement unit)'
 sidebar:
-  label: 'Inertial Measurement Unit'
   order: 4
 ---
 

@@ -13,7 +13,7 @@ first, and read the pages linked here before you buy anything expensive.
 ## Guidance
 
 - A [Windows tablet](/hardware/components/tablet/)
-- A [GNSS receiver](/hardware/components/gps-modules-standard-or-micro/),
+- A [GNSS receiver](/hardware/components/gnss-receivers/),
   such as an ArduSimple ZED-F9P, with an
   [antenna](/hardware/components/choosing-an-antenna/) and cable. For two
   antennas, you need two receivers or a dual-antenna receiver such as the

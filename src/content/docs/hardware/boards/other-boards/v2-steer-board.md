@@ -1,7 +1,6 @@
 ---
-title: 'Build Version 2 Steer Board'
+title: 'Steer board PCB v2'
 sidebar:
-  label: 'Brians old board'
   order: 1
 ---
 

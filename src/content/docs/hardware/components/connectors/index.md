@@ -1,7 +1,6 @@
 ---
-title: 'Connector database'
+title: 'Connectors'
 sidebar:
-  label: 'Connectors'
   order: 13
 ---
 

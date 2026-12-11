@@ -1,5 +1,5 @@
 ---
-title: 'Machine board - full guide'
+title: 'Machine board guide'
 sidebar:
   order: 2
 ---

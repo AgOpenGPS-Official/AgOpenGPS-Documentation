@@ -1,5 +1,5 @@
 ---
-title: 'All-In-One Board guide'
+title: 'Choosing and ordering the board'
 sidebar:
   order: 1
 ---

@@ -1,7 +1,6 @@
 ---
-title: 'Configuring the Ardusimple F9P (a.k.a U-Blox ZED-F9P GPS Receiver)'
+title: 'Configuring the F9P'
 sidebar:
-  label: 'Configuring the F9P'
   order: 1
 ---
 

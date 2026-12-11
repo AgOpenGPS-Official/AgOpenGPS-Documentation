@@ -42,7 +42,7 @@ self-assembly. It's pretty easy to do, but if you're not keen, ask in the forum
 or the telegram channel for help. The information for how to build the board is
 [here](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB). You
 will also need the [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro is recommended)](/hardware/components/gps-modules-standard-or-micro/), an
+[F9P (micro is recommended)](/hardware/components/gnss-receivers/), an
 [antenna](/hardware/components/choosing-an-antenna/) and the
 [BNO085](/hardware/components/imu-inertial-measurement-unit/)
 
@@ -51,10 +51,10 @@ will also need the [Teensy](/hardware/components/teensy-4-1/), the
 ## My tractor has a steering valve, but it's not CANBUS. I believe it's a standard PWM-style hydraulic valve
 
 For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
+[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
 ordered mostly pre-assembled. You will also need the
 [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
 an [antenna](/hardware/components/choosing-an-antenna/), a
 [Cytron](/hardware/components/cytron-motor-driver/), a
 [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
@@ -66,10 +66,10 @@ one on the tractor) and the
 ## My tractor isn't steer-ready, I want to use the Keya steering wheel
 
 For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
+[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
 ordered mostly pre-assembled. You will also need the
 [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
 an [antenna](/hardware/components/choosing-an-antenna/), a
 [Cytron](/hardware/components/cytron-motor-driver/), a
 [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
@@ -81,10 +81,10 @@ one on the tractor), the [Keya motorised wheel](/hardware/steering-options/keya-
 ## My tractor isn't steer-ready, I want to fit my own hydraulic valve block
 
 For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
+[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
 ordered mostly pre-assembled. You will also need the
 [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
 an [antenna](/hardware/components/choosing-an-antenna/), a
 [Cytron](/hardware/components/cytron-motor-driver/), a
 [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
@@ -96,10 +96,10 @@ and the [BNO085](/hardware/components/imu-inertial-measurement-unit/)
 ## My tractor isn't steer-ready, I want to fit my own wheel motor
 
 For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/aio-board-versions/). The board can be
+[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
 ordered mostly pre-assembled. You will also need the
 [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gps-modules-standard-or-micro/),
+[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
 an [antenna](/hardware/components/choosing-an-antenna/), a
 [Cytron](/hardware/components/cytron-motor-driver/), a
 [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the

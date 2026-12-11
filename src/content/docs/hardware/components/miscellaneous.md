@@ -1,7 +1,6 @@
 ---
-title: 'Miscellaneous'
+title: 'Miscellaneous hardware'
 sidebar:
-  label: 'Miscellaneous hardware'
   order: 15
 ---
 

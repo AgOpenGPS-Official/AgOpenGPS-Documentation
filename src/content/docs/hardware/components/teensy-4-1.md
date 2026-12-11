@@ -1,7 +1,6 @@
 ---
-title: 'Teensy 4.1 (a.k.a the brain of the board)'
+title: 'Teensy 4.1'
 sidebar:
-  label: 'Teensy 4.1'
   order: 3
 ---
 

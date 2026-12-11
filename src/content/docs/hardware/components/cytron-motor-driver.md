@@ -1,7 +1,6 @@
 ---
-title: 'Cytron motor driver'
+title: 'Cytron MD13S motor driver'
 sidebar:
-  label: 'Cytron MD13S driver'
   order: 7
 ---
 

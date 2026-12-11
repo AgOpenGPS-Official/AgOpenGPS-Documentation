@@ -1,7 +1,6 @@
 ---
-title: 'Choosing an Antenna'
+title: 'GNSS antenna'
 sidebar:
-  label: 'GNSS Antenna'
   order: 2
 ---
 

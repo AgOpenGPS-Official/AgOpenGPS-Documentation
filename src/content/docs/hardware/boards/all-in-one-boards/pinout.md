@@ -1,7 +1,6 @@
 ---
-title: 'AIO Board Pinout'
+title: 'Ampseal pinout'
 sidebar:
-  label: 'Ampseal 23 pinout'
   order: 6
 ---
 
