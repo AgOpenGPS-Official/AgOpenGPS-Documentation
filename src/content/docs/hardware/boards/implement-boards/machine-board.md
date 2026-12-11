@@ -1,5 +1,6 @@
 ---
 title: 'Machine Board'
+description: 'An Arduino Nano based board that switches sections through relays.'
 sidebar:
   label: 'Machine Board for relay control'
   order: 1

@@ -1,5 +1,6 @@
 ---
 title: 'Ampseal wiring harness'
+description: 'Building a wiring harness for the Ampseal connector: shopping list, assembly and checks.'
 sidebar:
   order: 7
 ---

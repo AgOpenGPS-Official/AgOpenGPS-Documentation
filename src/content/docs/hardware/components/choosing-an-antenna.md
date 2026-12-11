@@ -1,5 +1,6 @@
 ---
 title: 'GNSS antenna'
+description: 'Antennas that work well with AgOpenGPS, for single or dual setups.'
 sidebar:
   order: 2
 ---

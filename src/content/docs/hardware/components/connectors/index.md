@@ -1,5 +1,6 @@
 ---
 title: 'Connectors'
+description: 'Connectors by number of pins, with places to buy them.'
 sidebar:
   order: 13
 ---

@@ -1,5 +1,6 @@
 ---
 title: 'Wheel Angle Sensor'
+description: 'Tells AgOpenGPS which way the wheels point, and the sensors that work for it.'
 sidebar:
   order: 5
 ---

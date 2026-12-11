@@ -1,5 +1,6 @@
 ---
 title: 'Parts for the board'
+description: 'The modules that go on the board (Teensy, IMU, GNSS receiver, motor driver) and the headers, jumpers, connectors and enclosure you also need.'
 sidebar:
   order: 2
 ---

@@ -1,5 +1,6 @@
 ---
 title: 'GNSS receivers'
+description: 'Choosing a GNSS receiver: single or dual antenna, and which ArduSimple simpleRTK2B to buy (Standard or Micro).'
 sidebar:
   order: 1
 ---

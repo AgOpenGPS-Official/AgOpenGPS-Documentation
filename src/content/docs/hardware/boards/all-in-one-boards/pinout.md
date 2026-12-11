@@ -1,5 +1,6 @@
 ---
 title: 'Ampseal pinout'
+description: 'What connects to which pin of the 23-pin Ampseal connector.'
 sidebar:
   order: 6
 ---

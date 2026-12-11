@@ -1,5 +1,6 @@
 ---
 title: 'Configuring the Teensy'
+description: 'Loading the AgOpenGPS firmware onto the Teensy, with AOG-Configomatic or by hand.'
 sidebar:
   order: 2
 ---

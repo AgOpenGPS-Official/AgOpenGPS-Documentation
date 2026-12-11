@@ -1,5 +1,6 @@
 ---
 title: 'Windows Tablet'
+description: 'Choosing a Windows tablet to run AgOpenGPS: what to look for, models to consider and avoid, and how to power and mount it in the cab.'
 sidebar:
   order: 6
 ---

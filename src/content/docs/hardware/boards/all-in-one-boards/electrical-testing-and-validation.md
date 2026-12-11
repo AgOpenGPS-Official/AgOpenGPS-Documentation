@@ -1,5 +1,6 @@
 ---
 title: 'Electrical testing and validation'
+description: "Checking the board's voltages with a multimeter and bench power supply, and keeping the Teensy safe when it's on USB and 12 V at the same time."
 sidebar:
   order: 4
 ---

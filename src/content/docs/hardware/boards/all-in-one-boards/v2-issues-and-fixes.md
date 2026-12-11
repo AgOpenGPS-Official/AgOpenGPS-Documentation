@@ -1,5 +1,6 @@
 ---
 title: 'AIO v2.x issues and fixes'
+description: 'Known problems of v2.x boards and how to fix them.'
 sidebar:
   order: 8
 ---

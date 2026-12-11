@@ -1,5 +1,6 @@
 ---
 title: 'AIO v4.x issues and fixes'
+description: "On v4.1 Standard boards, cutting a trace for 24 V motors and a misleading label; v4.5 boards don't need it."
 sidebar:
   order: 9
 ---

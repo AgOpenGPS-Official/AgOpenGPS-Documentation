@@ -1,5 +1,6 @@
 ---
 title: 'Steer board PCB v2'
+description: "Brian Tischler's earlier steer board: ordering the PCB and building it."
 sidebar:
   order: 1
 ---

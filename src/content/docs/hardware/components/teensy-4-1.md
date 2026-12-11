@@ -1,5 +1,6 @@
 ---
 title: 'Teensy 4.1'
+description: 'The microcontroller on the all-in-one board: which one to buy and how to fit it.'
 sidebar:
   order: 3
 ---

@@ -1,5 +1,6 @@
 ---
 title: 'Choosing and ordering the board'
+description: 'Standard or Micro, the board versions, and how to order the PCB from JLCPCB.'
 sidebar:
   order: 1
 ---

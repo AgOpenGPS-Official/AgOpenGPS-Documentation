@@ -1,5 +1,6 @@
 ---
 title: 'Configuring the F9P'
+description: 'Updating the firmware and loading the configuration onto the ZED-F9P receiver, with AOG-Configomatic or U-Center.'
 sidebar:
   order: 1
 ---

@@ -1,6 +1,6 @@
 ---
 title: 'Steering Options'
-description: 'The ways AgOpenGPS can steer your tractor (CANBUS, hydraulic valve, Keya motor or DIY motor), and which one suits yours.'
+description: 'The ways AgOpenGPS can steer your tractor (CANBUS, Keya motor, DIY motor, hydraulic valve or Danfoss valve), and which one suits yours.'
 sidebar:
   order: 2
 childList: true
