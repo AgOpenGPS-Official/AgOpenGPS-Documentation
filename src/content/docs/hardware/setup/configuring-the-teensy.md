@@ -1,62 +1,83 @@
 ---
 title: 'Configuring the Teensy'
-description: 'Loading the AgOpenGPS firmware onto the Teensy, with AOG-Configomatic or by hand.'
+description: 'Loading the AgOpenGPS firmware onto the Teensy, with AOG-Configomatic or Teensy Loader.'
 sidebar:
   order: 2
 ---
 
-## Overview
+_Checked against AOG-Configomatic 2.0.0.41._
 
-In order for your Teensy to work in the AgOpenGPS system, you need to program it
-with the relevant firmware. Sounds complex, but it isn't too hard really.
+The Teensy on the all-in-one board needs the AgOpenGPS firmware before it works
+with AgOpenGPS. This page shows how to load it with AOG-Configomatic, a small
+Windows tool from the community, or with Teensy Loader from PJRC, the maker of
+the Teensy. To compile the firmware yourself, see
+[Compiling the Teensy firmware](/hardware/setup/compiling-the-teensy-firmware/).
 
-There three two options to do this:
+## Before you start
 
-- Using AOG-Configomatic (probably the most beginner-friendly method)
-- Using the Teensyloader (the next easiest way)
-- Using Teensyduinio (the not-so-easy way)
+- Take the Teensy off the board and connect it directly to the PC with a USB
+  cable.
+- Connect only the Teensy, not a GNSS receiver at the same time.
+- Close the Arduino IDE, if you have it open.
 
-## AOG-Configomatic method
+## Load the firmware with AOG-Configomatic
 
-Go [here](https://github.com/lansalot/AOGConfigOMatic/releases) and check out
-this AOG Teensy flashing tool, that will provide the firmware and everything for
-you. All you should have to do is click two buttons. It provides a simple way to
-pick and choose firmwares for you, and could save you having to look through
-folders for the correct one for your use case.
+Download the latest release of
+[AOG-Configomatic](https://github.com/lansalot/AOGConfigOMatic/releases) and
+start it. Then follow these steps. The numbers in the screenshot are the step
+numbers.
 
-![image](./img/teensy-flasher.png)
+![The Teensy tab of AOG-Configomatic with AIO-4.1 selected, and the tab, the firmware list, the Teensy list and the Program! button marked for steps 1 to 4](./img/aog-configomatic-teensy.png)
 
-It will also configure the ublox F9P for you, so give it a try!
+1. Choose the **Teensy** tab.
+2. Under **Available firmwares**, open **All-In-One** and select the firmware
+   for your board: **AIO-4.1** for a v4 board, **AIO-2.5** for a v2.5 board.
+   The other folders have firmware for special setups, such as Keya motors or
+   steering over CANBUS. Only use them if you know you need them.
+3. Check that your Teensy appears under **Teensy**. It appears by itself when
+   you connect it.
+4. Click **Program!** and wait until the message area shows
+   `Finished programming`.
 
----
+Then put the Teensy back on the board.
 
-## Teensy Loader method
+### If it doesn't work
 
-Download the hex file (this is the compiled software) and the program to load it
-to the Teensy, from the repository:
-https://github.com/AgOpenGPS-Official/Boards/tree/main/TeensyModules/AIO%20Micro%20v4/Firmware
+- **Program!** stays greyed out: AOG-Configomatic doesn't see a Teensy, or you
+  selected a folder instead of a firmware. Check the USB cable and select a
+  firmware, not a folder.
+- `Couldn't reboot Teensy - try pressing the white button on it to trigger download and press Program again`:
+  press the white button on the Teensy, then click **Program!** again.
 
-![image](./img/github-teensy-firmware.png)
+  ![The white button on the Teensy, marked with a red arrow](./img/teensy-program-button.png)
 
-Run the TeensyLoader app:
+- `Are you sure nothing else is using the Teensy?`: another program, such as
+  the Arduino IDE, is using the Teensy. Close it, or unplug the Teensy and plug
+  it in again, and click **Program!** again.
 
-![image](./img/teensy-loader.png)
+## Load the firmware with Teensy Loader
 
-and then select File, Open Hex, and open the hex file you downloaded.
+If AOG-Configomatic doesn't work for you, you can load the firmware with Teensy
+Loader. From the Boards repository, download the firmware (the `.hex` file) and
+`teensyLoader.exe` from the folder for your board:
 
-![image](./img/teensy-loader.png)
+- [AIO v4 Firmware](https://github.com/AgOpenGPS-Official/Boards/tree/main/TeensyModules/AIO%20v4%20Firmware)
+  for a v4 board.
+- [AIO v2.5/Firmware](https://github.com/AgOpenGPS-Official/Boards/tree/main/TeensyModules/AIO%20v2.5/Firmware)
+  for a v2.5 board.
 
-Now would be a great time to plug the Teensy in - if this is the first time this
-Teensy has been connected, it might well install some drivers, so give it a
-moment to settle. When all is calm, press the green button to flash it. You
-might have to press the white button on the Teensy too if nothing happens, to
-allow the Teensy to pull the image down (generally, you only have to do this the
-first time you flash it tho).
+Then:
 
-![image](./img/teensy-program-button.png)
+1. Start `teensyLoader.exe`, choose **File** › **Open HEX File** and select the
+   firmware.
+2. Connect the Teensy to the PC. The first time, Windows might install drivers;
+   wait until it's done.
+3. Click **Auto**, so that it lights up green. If nothing happens, press the
+   white button on the Teensy.
 
-Takes just a moment, then you're done!
+   ![Teensy Loader, asking to press the button on the Teensy](./img/teensy-loader.png)
 
-## Teensyduinio method
-
-See [Compiling the Teensy firmware](/hardware/setup/compiling-the-teensy-firmware/).
+After a moment, the firmware is loaded. Then put the Teensy back on the
+board. PJRC's
+[Teensy Loader guide](https://www.pjrc.com/teensy/loader_win10.html) shows the
+program in more detail.
