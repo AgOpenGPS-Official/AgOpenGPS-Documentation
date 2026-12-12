@@ -5,165 +5,144 @@ sidebar:
   order: 3
 ---
 
-Some people like a challenge, so here's the hard way - and before you go any
-further, don't plug the Teensy in just yet!
+Usually you load a finished firmware onto the Teensy, as described in
+[Configuring the Teensy](/hardware/setup/configuring-the-teensy/). Compile it
+yourself only if you want to change the code or need a change that isn't in a
+finished firmware yet. You need the Arduino IDE, the program for writing and
+loading code onto boards like the Teensy, and Teensyduino, which adds support
+for the Teensy to it.
 
-[Retrieve the code](https://github.com/AgOpenGPS-Official/Boards/archive/refs/heads/main.zip)
-and unzip it.
+:::caution[Arduino IDE 1.8.19 and Teensyduino 1.57]
+Use Teensyduino 1.57: with newer versions, the Teensy keeps rebooting once
+it's loaded. The Teensyduino 1.57 installer only works with the Arduino IDE
+1.8.
+:::
 
-NOTE: it may be version 5.5, 5.7, 5.7.1 whatever is in the support folder. Go
-with the latest that's there!
+The screenshots on this page show older versions of the firmware and its
+folders. The steps are the same.
 
-You will need:
+## Install the software
 
-- [Arduino IDE 1.8.x](https://www.arduino.cc/en/software) (legacy version).
-  Version 2 has some issues occasionally, so don't use that
-- [TeensyDuino](https://www.pjrc.com/teensy/td_157/TeensyduinoInstall.exe) - use
-  1.5.7, this is known to work. Newer versions will cause the Teensy to
-  constantly reboot once flashed, that's no use.
+1. Download the [Arduino IDE 1.8.19](https://www.arduino.cc/en/software):
+   under **Legacy IDE (1.8.19)**, choose **Windows Win 7 and newer** and click
+   **DOWNLOAD**. Also download
+   [Teensyduino 1.57](https://www.pjrc.com/teensy/td_157/TeensyduinoInstall.exe).
 
-![image](../img/arduino-legacy-ide-download.png)
+   ![The Legacy IDE (1.8.19) section of the Arduino download page, with Windows Win 7 and newer and the DOWNLOAD button](../img/arduino-legacy-ide-download.png)
 
-Your downloads folder will likely look something like this:
+2. Install the Arduino IDE with the default settings. When Windows asks
+   whether to install device software, click **Install**.
 
-![image](../img/arduino-download-folder.png)
+   ![Windows asking whether to install the Adafruit ports driver](../img/arduino-device-software-1.png)
+   ![Windows asking whether to install the Arduino USB driver from Arduino srl](../img/arduino-device-software-2.png)
+   ![Windows asking whether to install the Arduino USB driver from Arduino LLC](../img/arduino-device-software-3.png)
 
-And while you're at it, right-click on the ZIP file with the code from Github,
-and do Extract All. Accept the default locations.
+3. Start the Teensyduino installer and click **Next**.
 
-Grab the Arduino IDE from the link above and install it. Accept all the default
-during the installation. If you get asked to install device software or other
-drivers, agree:
+   ![The first page of the Teensyduino 1.57 installer, listing the supported Arduino versions](../img/teensyduino-installer.png)
 
-![image](../img/arduino-device-software-1.png)
-![image](../img/arduino-device-software-2.png)
-![image](../img/arduino-device-software-3.png)
+4. On **Virtual Serial Driver**, click **Next**. On Windows 10 and newer, no
+   driver is needed.
 
-Once that's done, install TeensyDuino.
+   ![The Virtual Serial Driver page of the Teensyduino installer, saying that no driver installation is needed](../img/teensyduino-install-serial-driver.png)
 
-![image](../img/teensyduino-installer.png)
-![image](../img/teensyduino-install-serial-driver.png)
+5. On **Select Arduino Folder**, check that the folder of the Arduino IDE is
+   selected, and click **Next**.
 
-It should find your Arduino IDE (you did accept the defaults, didn't you?) so
-accept that:
+   ![The Select Arduino Folder page of the Teensyduino installer, with the Arduino folder selected](../img/teensyduino-arduino-folder.png)
 
-![image](../img/teensyduino-arduino-folder.png)
+6. On **Libraries to Install**, leave **All** selected and click **Next**.
 
-Who likes a good library? You do! Install them!
+   ![The Libraries to Install page of the Teensyduino installer, with All selected](../img/teensyduino-install-libraries.png)
 
-![image](../img/teensyduino-install-libraries.png)
+7. When the installer shows **Finished**, click **Done**.
 
-And when it's done, you'll see something like this:
+   ![The Finished page of the Teensyduino installer](../img/teensyduino-install-finished.png)
 
-![image](../img/teensyduino-install-finished.png)
+## Get the code
 
-You can plug your Teensy in now over USB - and make sure it is removed from the
-Panda or All-in-one-boards!!
+Download the
+[Boards repository as a zip file](https://github.com/AgOpenGPS-Official/Boards/archive/refs/heads/main.zip),
+right-click it and choose **Extract All**. In the extracted `Boards-main`
+folder, the code for your board is in:
 
-Now would be a great time to make sure the drivers are OK. Right-click on your
-Start menu (or long-press the start menu if you're on a touch-screen), and pick
-Device Manager.
+- `TeensyModules\AIO v4 Firmware\AIO_v4_Firmware` for a v4 board.
+- `TeensyModules\AIO v2.5\Firmware\Autosteer_gps_teensy_v2_5` for a v2.5
+  board.
 
-![image](../img/windows-device-manager.png)
+## Compile and load the firmware
 
-Find the Ports (COM & LPT) section, and open it. Your Teensy should be there,
-without any red crosses or exclamation marks beside it. Note that your port
-number, in this case COM3, will likely be different. Remember that number, it's
-important. Also, to aid in identification, make sure you don't have any other
-devices plugged in that might be assigning COM ports (eg, your ZED-F9P modules):
+1. Take the Teensy off the board and connect it to the PC with a USB cable.
+2. Start the Arduino IDE. If Windows Defender Firewall asks about Java, click
+   **Allow access**.
 
-![image](../img/device-manager-ports.png)
+   ![Windows Defender Firewall asking whether to allow Java, with the Allow access button](../img/arduino-java-firewall.png)
 
-Then, you're going to load the software to your Teensy. Start the Arduino IDE.
-If you see any messages like this, select "Allow Access":
+3. Choose **File** › **Open**, go to the folder for your board and open the
+   file with the same name as the folder (type **Arduino file**). It opens in a new window; you
+   can close the empty one.
 
-![image](../img/arduino-java-firewall.png)
+   ![The Look in list of the Open dialog, with a red arrow at the firmware folder](../img/arduino-open-sketch-folder.png)
+   ![The Open dialog of the Arduino IDE, with the Arduino file that has the same name as the folder selected](../img/arduino-open-sketch.png)
 
-It'll come up with an empty "sketch", but we don't care about that. File, Open
-and find your way down into the files you extracted:
+4. Choose **Tools** › **Board** › **Teensyduino** › **Teensy 4.1**.
 
-![image](../img/arduino-open-sketch-folder.png)
+   ![The Tools menu of the Arduino IDE, with Board, Teensyduino and Teensy 4.1](../img/arduino-select-board.png)
 
-Once you've found that folder, pick the file shown (it will be named the same as
-the folder - and the version might well be different if a new one is released
-and this wiki page hasn't been updated):
+5. Choose **Tools** › **CPU Speed** › **450 MHz**. This keeps the chip a little
+   cooler.
 
-![image](../img/arduino-open-sketch.png)
+   ![The Tools menu of the Arduino IDE, with CPU Speed and 450 MHz](../img/arduino-select-cpu-speed.png)
 
-Another instance of the Arduino IDE will open (you can close the empty one), and
-now we're just about ready to send it to the Teensy. However, despite having the
-IDE and TeensyDuino installed, the Arduino software doesn't actually exactly
-what model of Teensy you have (it might have guessed it right, it might not), so
-we need to check some items on the Tools menu. The first to pick is the board,
-so go make sure 4.1 is picked.
+6. Choose **Tools** › **Port** and the port that says **Teensy 4.1**.
 
-![image](../img/arduino-select-board.png)
+   ![The Tools menu of the Arduino IDE, with Port and COM3 Serial (Teensy 4.1)](../img/arduino-select-port.png)
 
-You might notice when you return to the Tools menu, that there are more options
-on there now that weren't there before. Don't worry about that.
+7. Click **Upload**, the arrow pointing right in the toolbar. The Arduino IDE
+   compiles the firmware, which can take up to a couple of minutes, and loads
+   it onto the Teensy. When the status bar shows **Done uploading.**, the
+   firmware is on the Teensy. Teensy Loader opens as well; press the white
+   button on the Teensy only if the upload doesn't finish.
 
-We can lower the speed to 450mhz which will keep the chip a little cooler with
-no ill effect:
+   ![The toolbar of the Arduino IDE, with the Upload button framed, second from the left](../img/arduino-toolbar.png)
+   ![The Arduino IDE compiling the firmware, with the progress bar at the bottom](../img/arduino-upload.png)
+   ![The Arduino IDE after Done uploading, with Teensy Loader open](../img/arduino-teensy-flasher.png)
 
-![image](../img/arduino-select-cpu-speed.png)
+Warnings at the bottom of the window are fine. Red error messages mean that
+something went wrong (see [If it doesn't work](#if-it-doesnt-work)).
 
-There will likely be a choice for the Port, so make sure you've the one that
-says Teensy 4.1 picked and ticked:
+## Check that it works
 
-![image](../img/arduino-select-port.png)
+Choose **Tools** › **Serial Monitor**. The Serial Monitor shows the messages
+the firmware writes when it starts, such as `Start setup`. Messages about
+missing hardware, such as `ADC Connecton FAILED!`, are normal while the Teensy
+is off the board.
 
-Now the exciting part - you're a software developer for the next few minutes.
-Click the second icon on the toolbar, the Right-arrow, and all being well, it
-should compile it and send it to the Teensy! Depending how decent your computer
-is, this may take anything from a couple of seconds to a couple of minutes.
-Watch the green progress bar down the bottom:
+![The Tools menu of the Arduino IDE, with Serial Monitor](../img/arduino-menu-serial-monitor.png)
+![The Serial Monitor with the start-up messages of the firmware](../img/arduino-serial-monitor.png)
 
-![image](../img/arduino-toolbar.png)
+Then put the Teensy back on the board.
 
-![image](../img/arduino-upload.png)
+## If it doesn't work
 
-You might notice a couple of warnings - ignore those. Red text means something
-has gone wrong tho, in which case paste a screenshot or the text in
-Discourse/Telegram and ask for help.
+- **Red error messages when compiling:** check that **Tools** › **Board** is
+  set to **Teensy 4.1** (step 4). The selected board is shown at the bottom
+  right of the window. With any other board, compiling fails, with different
+  messages for each board.
 
-![image](../img/arduino-teensy-flasher.png)
+  ![Error messages at the bottom of the Arduino IDE, with the status bar showing Teensy 4.0, the wrong board](../img/arduino-problems.png)
 
-The Teensy flasher (ahem) might pop up and ask you to press a button the
-Teensy - that's the big white button if so - but it might well just crack on and
-flash it for you. Watch for the flashing red lights on the Teensy. And then when
-it's finished... nothing. Silence. Just that screen, and no lights on the Teensy
-(the reason it was likely flashing when you plugged it in for the first time is
-it was running what's known as the "blink sketch" - code that does nothing more
-than flash the little LED).
+- **The Teensy keeps rebooting after loading, and Windows keeps playing the
+  USB sound:** you used a Teensyduino version other than 1.57. Install 1.57,
+  or load a finished firmware as described in
+  [Configuring the Teensy](/hardware/setup/configuring-the-teensy/).
+- **No port says Teensy 4.1:** open the Device Manager (right-click **Start**
+  and choose **Device Manager**). Under **Ports (COM & LPT)**, the Teensy
+  appears as **USB Serial Device (COMx)**, without a warning sign. If it
+  doesn't appear, check the USB cable. To tell which port is the Teensy,
+  unplug other devices that use a COM port, such as GNSS receivers.
 
-So, how do we know it's working? We go to the monitor!
+  ![The Device Manager with Ports (COM & LPT) open, showing USB Serial Device (COM3)](../img/device-manager-ports.png)
 
-![image](../img/arduino-menu-serial-monitor.png)
-
-It's likely saying something like this:
-
-![image](../img/arduino-serial-monitor.png)
-
-And congratulations - your Teensy is now running the AgIO code! You can put it
-back in either the Panda board, or your all-in-one board now!
-
-(Sorry tho, that's possibly your software developing days over)
-
-## Problems
-
-I got weird red message in text! Help!
-
-![image](../img/arduino-problems.png)
-
-First thing to do is CHECK YOUR MODEL! If it's not set to Teensy 4.1, it won't
-work. And every wrong model will likely throw you a different message. Go back
-above and set it properly.
-
----
-
-I flashed it according to instructions, but it keeps making the USB disconnect
-noise and rebooting?
-
-Yeah, TeensyDuino versions other than 1.57 will cause that. Use the easy method
-above to skip all that grief, or make sure you are using the correct versions as
-described in the instructions.
+For any other problem, see
+[How to ask for help](/troubleshooting/#how-to-ask-for-help).
