@@ -2,37 +2,31 @@
 title: 'Suppliers and scammers'
 description: 'Sellers with a good reputation in the community, and sellers to avoid.'
 sidebar:
-  order: 8
+  order: 1
 ---
 
-## Suppliers ✅
+## Suppliers
 
-Note that these are self-submitted and are not "official AOG" in any way. All
-vendors here do have a good reputation within the AOG community however.
-
----
+These sellers asked to be listed and have a good reputation in the AgOpenGPS
+community. They aren't official AgOpenGPS partners.
 
 ### Europe
 
-Netherlands: https://raycorp.nl/Webshop
-
-Austria: https://www.autosteer.cc/
-
-Hungary: https://agopen.shop/
-
-Poland: https://navisklep.pl/
+- Austria: [AutoSteer.cc](https://www.autosteer.cc/)
+- Hungary: [AgOpen Shop](https://agopen.shop/)
+- Poland: [Navisklep.pl](https://navisklep.pl/)
 
 ### North America
 
-Canada: http://www.diyfarmtech.ca/
+- Canada: [DIY Farm Tech](https://diyfarmtech.ca/)
 
-###
+## Scammers
 
----
+AgOpenGPS is free to download. The sellers below charge for it anyway, by
+selling ordinary hardware with AgOpenGPS installed at an inflated price.
 
-## Scammers ⚠️
+:::caution[Don't buy from these sellers]
 
-### aggps.ca
+- **aggps.ca:** overpriced reconditioned laptops with AgOpenGPS preinstalled.
 
-This lot do nothing other than sell over-priced reconditioned laptops loaded
-with agopengps. Avoid, and tell your friends.
+:::

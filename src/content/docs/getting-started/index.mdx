@@ -69,14 +69,13 @@ Section control and rate control need extra boards on the implement side. See
    [IMU](/hardware/components/imu-inertial-measurement-unit/) works well
    for most people. Two antennas measure heading and roll directly and have
    advantages at very low speeds. See
-   [GNSS modules](/hardware/components/gnss-receivers/).
+   [GNSS receivers](/hardware/components/gnss-receivers/).
 4. **Where your RTK corrections come from.** For centimetre accuracy, the
-   receiver needs a correction signal from a nearby base station: a public or
-   commercial service, a free community network, or a base station you build
-   yourself. See [RTK setup](/software/setup/rtk/).
+   receiver needs a correction signal from a nearby base station: a government
+   network, a free community network, a commercial service, or a base station
+   you build yourself. See [RTK setup](/software/setup/rtk/).
 
-Then see the [hardware quickstart](/hardware/hardware-quickstart-guide/) for
-the list of what to buy.
+Then see [What to buy](/hardware/what-to-buy/) for the list of parts.
 
 ## How the parts fit together
 
@@ -84,7 +83,7 @@ A typical autosteer setup looks like this. For guidance only, you just need the
 antenna, the receiver and the tablet: the receiver then plugs straight into the
 tablet.
 
-![Diagram of a typical AgOpenGPS autosteer setup. The GNSS antenna, and optionally a second antenna, connect to the GNSS receiver. In an autosteer setup, the receiver sits on the all-in-one board next to the Teensy; for guidance only, it plugs straight into the tablet. The wheel angle sensor, and optionally the IMU and the steer switch, also connect to the board. On the Windows tablet, AgIO talks to the board over Ethernet or USB and optionally receives RTK corrections over the internet, and exchanges data with AgOpenGPS. The board drives the steering actuator, a motor or valve.](/diagrams/system-overview.drawio.svg)
+![Diagram of a typical AgOpenGPS autosteer setup. The GNSS antenna, and optionally a second antenna, connect to the GNSS receiver. In an autosteer setup, the receiver sits on the all-in-one board next to the Teensy; for guidance only, it plugs straight into the tablet. The wheel angle sensor, the IMU (if there is no second antenna) and optionally the steer switch also connect to the board. On the Windows tablet, AgIO talks to the board over Ethernet or USB and optionally receives RTK corrections over the internet, and exchanges data with AgOpenGPS. The board drives the steering actuator, a motor or valve.](/diagrams/system-overview.drawio.svg)
 
 For guidance you need:
 
@@ -126,7 +125,7 @@ For autosteer you add:
 
 2. **Choose and buy your parts.** Work through the
    [decisions](#decisions-to-make-before-you-buy) and the
-   [hardware quickstart](/hardware/hardware-quickstart-guide/). Read
+   [What to buy](/hardware/what-to-buy/) list. Read
    [Suppliers and scammers](/hardware/suppliers-and-scammers/) before you
    order.
 
@@ -137,9 +136,8 @@ For autosteer you add:
 
 4. **Load the firmware and configure the receiver.** Flash
    [the Teensy](/hardware/setup/configuring-the-teensy/),
-   configure
-   [the GNSS receiver](/hardware/setup/configuring-the-zed-f9p/)
-   and [set up your tablet](/software/setup/install/).
+   and configure the GNSS receiver (for a ZED-F9P, see
+   [Configuring the F9P](/hardware/setup/configuring-the-zed-f9p/)).
 
 5. **Install it on the tractor.** Fit the steering actuator, the wheel angle
    sensor and the antenna, and run the
@@ -152,7 +150,8 @@ For autosteer you add:
 7. **Set up RTK.** Connect AgIO to your correction source. See
    [RTK setup](/software/setup/rtk/).
 
-8. **Configure, calibrate and test.** Enter your tractor's dimensions,
+8. **Configure, calibrate and test.** Enter your tractor's dimensions (see
+   [Configuration](/software/agopengps-orientation/configuration/)),
    calibrate the wheel angle sensor and steering, and do the safety checks in
    [Safety and disclaimer](/safety/). Make your first test drive slowly, in an
    open field.
