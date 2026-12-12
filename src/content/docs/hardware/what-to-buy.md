@@ -30,12 +30,14 @@ On top of the guidance hardware:
   [Ampseal wiring harness](/hardware/boards/all-in-one-boards/ampseal-wiring-harness/))
 - A [Teensy 4.1](/hardware/components/teensy-4-1/), the 'brain' of the
   board
-- A [wheel angle sensor](/hardware/components/wheel-angle-sensor/)
+- A [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (not needed
+  for CANBUS steering)
 - A [steering actuator](/hardware/steering-options/), such as a Keya motor kit,
   a DIY motor or a hydraulic valve. Some steering options, such as steering
   through the tractor's CAN bus, need different parts; see their pages.
 - A [Cytron motor driver](/hardware/components/cytron-motor-driver/) to
-  power the steering actuator (not needed for the Keya motor)
+  power the steering actuator, for the steering options that need one (see
+  [Steering options](/hardware/steering-options/#which-option-suits-your-tractor))
 - An [IMU](/hardware/components/imu-inertial-measurement-unit/) if you use
   a single antenna. With two antennas, you need a second receiver and antenna
   (or a dual-antenna receiver such as the UM982) instead.
