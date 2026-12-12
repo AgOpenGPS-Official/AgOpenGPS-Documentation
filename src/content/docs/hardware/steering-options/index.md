@@ -1,107 +1,56 @@
 ---
-title: 'Steering Options'
+title: 'Steering options'
 description: 'The ways AgOpenGPS can steer your tractor (CANBUS, Keya motor, DIY motor, hydraulic valve or Danfoss valve), and which one suits yours.'
 sidebar:
   order: 2
 childList: true
 ---
 
-## What are my options for steering the tractor???
+AgOpenGPS can steer your tractor in several ways. Which one suits you depends
+mostly on whether the tractor is steer-ready, that is, it came with or was
+prepared for factory autosteer, and if so, what kind of steering it has.
 
-Here are the main steering options available for AgOpenGPS:
+## Which option suits your tractor
 
-1. [**CANBUS Steering**](/hardware/steering-options/canbus/) For tractors that
-   are steer-ready and support CANBUS. Uses the tractor's built-in steering
-   system via electronic control.
+### Your tractor is steer-ready
 
-2. [**Keya Motorized Steering Wheel**](/hardware/steering-options/keya-motor/)  
-   For tractors without built-in steering, using a bolt-on Keya motorized
-   steering wheel.
+| Option                                                     | How it steers                                                           | Cytron motor driver |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------- |
+| [CANBUS](/hardware/steering-options/canbus/)               | Over the tractor's CAN bus                                              | Not needed          |
+| [Danfoss valve](/hardware/steering-options/danfoss-valve/) | Through the tractor's Danfoss integrated autosteer valve                | Not needed          |
+| Factory PWM valve (no page yet)                            | A factory valve with separate left and right PWM inputs (not a Danfoss) | Needed              |
 
-3. [**DIY Motor Steering**](/hardware/steering-options/diy-motor/) For tractors
-   without built-in steering, using a custom or off-the-shelf electric motor to
-   turn the steering wheel.
+### Your tractor isn't steer-ready
 
-4. [**Hydraulic Valve Block Add-on**](/hardware/steering-options/hydraulic-valve/)  
-   For
-   tractors without built-in steering, by adding your own hydraulic valve block
-   to control steering hydraulically.
+| Option                                                         | How it steers                                    | Cytron motor driver |
+| -------------------------------------------------------------- | ------------------------------------------------ | ------------------- |
+| [Keya motor](/hardware/steering-options/keya-motor/)           | A bolt-on motorised steering wheel               | Not needed          |
+| [DIY motor](/hardware/steering-options/diy-motor/)             | Your own electric motor turns the steering wheel | Needed              |
+| [Hydraulic valve](/hardware/steering-options/hydraulic-valve/) | Your own valve block in the steering hydraulics  | Needed              |
 
-5. [**Danfoss Integrated Valve**](/hardware/steering-options/danfoss-valve/)  
-   For tractors equipped with a Danfoss integrated autosteer valve.
+## What you need
 
-Each option has its own hardware and wiring requirements. Use the links and
-guides on this page to find the best fit for your tractor.
+Apart from the steering itself, the options use the parts listed in
+[What to buy](/hardware/what-to-buy/). All options except CANBUS also need a
+[wheel angle sensor](/hardware/components/wheel-angle-sensor/), or you use the
+one on the tractor.
 
----
+What each option needs on top:
 
-## My tractor is steer-ready and I believe it can be done via CANBUS.
+- **CANBUS:** a CAN transceiver (MCP2562) soldered onto the all-in-one board,
+  or Tony's CANBUS board instead of the all-in-one board. Tony's board is a
+  self-assembly board ([build files](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB));
+  a micro F9P is recommended for it.
+- **Danfoss valve:** the TC4227 chip on the all-in-one board (JLCPCB only
+  fits it if it's in stock when you order) and jumpers set on the board.
+- **Factory PWM valve:** a
+  [Cytron motor driver](/hardware/components/cytron-motor-driver/).
+- **Keya motor:** a modified firmware (AOG-Configomatic has it) and its own
+  12 V supply with an off switch, not powered through the board.
+- **DIY motor:** the motor, a mount, a Cytron motor driver, and a 12–24 V
+  step-up converter for a 24 V motor.
+- **Hydraulic valve:** an OC or LS valve block to match your steering unit, a
+  pressure or turn sensor, a Cytron motor driver, and preferably a relay for the
+  lock output.
 
-For this, you will want the CANBUS (aka "Tony's board") PCB. The board is
-self-assembly. It's pretty easy to do, but if you're not keen, ask in the forum
-or the telegram channel for help. The information for how to build the board is
-[here](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB). You
-will also need the [Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro is recommended)](/hardware/components/gnss-receivers/), an
-[antenna](/hardware/components/choosing-an-antenna/) and the
-[BNO085](/hardware/components/imu-inertial-measurement-unit/)
-
----
-
-## My tractor has a steering valve, but it's not CANBUS. I believe it's a standard PWM-style hydraulic valve
-
-For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
-ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
-an [antenna](/hardware/components/choosing-an-antenna/), a
-[Cytron](/hardware/components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
-one on the tractor) and the
-[BNO085](/hardware/components/imu-inertial-measurement-unit/)
-
----
-
-## My tractor isn't steer-ready, I want to use the Keya steering wheel
-
-For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
-ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
-an [antenna](/hardware/components/choosing-an-antenna/), a
-[Cytron](/hardware/components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
-one on the tractor), the [Keya motorised wheel](/hardware/steering-options/keya-motor/) and the
-[BNO085](/hardware/components/imu-inertial-measurement-unit/)
-
----
-
-## My tractor isn't steer-ready, I want to fit my own hydraulic valve block
-
-For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
-ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
-an [antenna](/hardware/components/choosing-an-antenna/), a
-[Cytron](/hardware/components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
-one on the tractor), the [Hydraulic block](/hardware/steering-options/hydraulic-valve/)
-and the [BNO085](/hardware/components/imu-inertial-measurement-unit/)
-
----
-
-## My tractor isn't steer-ready, I want to fit my own wheel motor
-
-For this, you will want the standard (All-in-one 4.x)
-[PCB](/hardware/boards/all-in-one-boards/choosing-and-ordering/). The board can be
-ordered mostly pre-assembled. You will also need the
-[Teensy](/hardware/components/teensy-4-1/), the
-[F9P (micro or standard, depending on the board)](/hardware/components/gnss-receivers/),
-an [antenna](/hardware/components/choosing-an-antenna/), a
-[Cytron](/hardware/components/cytron-motor-driver/), a
-[wheel angle sensor](/hardware/components/wheel-angle-sensor/) (if you can't use the
-one on the tractor), the [motor](/hardware/steering-options/diy-motor/) and the
-[BNO085](/hardware/components/imu-inertial-measurement-unit/)
+The detail pages explain each of these.
