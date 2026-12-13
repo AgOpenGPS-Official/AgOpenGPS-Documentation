@@ -3,7 +3,7 @@ title: 'Steering via Danfoss valve'
 description: 'Information on using a Danfoss integrated autosteer valve for steering. Explains wiring, board requirements, jumper settings, and how to identify and connect Danfoss valves.'
 sidebar:
   label: 'Danfoss valve'
-  order: 9
+  order: 2
 ---
 
 The original Danfoss solution was a 3-wire installation.

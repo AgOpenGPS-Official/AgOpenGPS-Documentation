@@ -3,7 +3,7 @@ title: 'Steering with DIY motor'
 description: 'Instructions for building a DIY steering wheel motor setup. Lists recommended motors (Phidgets, MFA, Aliexpress), mounting ideas, wiring tips, and freewheeling modifications for custom installations.'
 sidebar:
   label: 'DIY motor'
-  order: 6
+  order: 4
 ---
 
 You have 2 choices here: 24V or 12V

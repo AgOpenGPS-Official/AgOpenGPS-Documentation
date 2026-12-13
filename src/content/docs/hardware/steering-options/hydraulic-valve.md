@@ -3,7 +3,7 @@ title: 'Steering with hydraulic valve'
 description: 'Steering with an add-on hydraulic valve block: choosing an open-centre or load-sensing valve for your tractor, wiring, the pressure or turn sensor, and starting settings.'
 sidebar:
   label: 'Hydraulic valve'
-  order: 8
+  order: 5
 ---
 
 ## Motor? Nah - hydraulic please!
