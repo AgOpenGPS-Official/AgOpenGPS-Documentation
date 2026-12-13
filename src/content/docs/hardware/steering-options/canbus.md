@@ -1,135 +1,142 @@
 ---
-title: 'Steering via CANBUS'
-description: 'Steering a steer-ready tractor over CANBUS: the CANBUS board and parts, notes for Case/New Holland, Massey Ferguson, Fendt, Challenger, Claas and Valtra, and what it takes to engage.'
+title: 'Steering over CAN bus'
+description: "Steering a steer-ready tractor over its CAN bus: the CAN transceivers and Tony's CANBUS board, notes for Case/New Holland, Massey Ferguson, Fendt, Challenger, Claas and Valtra, and what it takes to engage."
 sidebar:
-  label: 'CANBUS'
+  label: 'CAN bus'
   order: 1
 ---
 
-CommonRail has written a superb guide on how to investigate the CANbus on your
-system - give it a good read!
+On a steer-ready tractor, AgOpenGPS can steer through the tractor's own CAN bus.
+The Teensy talks to the steering valve over the bus, and in some cases reads the
+engage button from it.
 
-https://discourse.agopengps.com/t/canbus-for-beginners-super-simple/3814/884
+## Learn about CAN bus
 
-https://discourse.agopengps.com/c/hardware/canbus/33
+- [CANBUS for beginners](https://discourse.agopengps.com/t/canbus-for-beginners-super-simple/3814/884):
+  CommonRail's guide on how to investigate the CAN bus of your tractor. Give it
+  a good read.
+- [How to sniff the CAN bus](https://youtu.be/O01Fy4dBw6s): a video on finding
+  joystick codes and other messages.
+- [CANBUS category on the forum](https://discourse.agopengps.com/c/hardware/canbus/33)
+- [Steering an MF 6718S over CANBUS](https://discourse.agopengps.com/t/steering-a-22-mf-6718s-over-canbus/11955):
+  a success story with the AIO board.
 
-[Here's a success story](https://discourse.agopengps.com/t/steering-a-22-mf-6718s-over-canbus/11955)
-using the AIO and CANBUS to control an MF 6718S
+## Hardware
 
-The Teensy has 3 CANBUS receivers on it, but you still need transceivers. The
-AIO 2.4 board has space for 2 transceivers and the 4.x boards have space for 1.
-The part you're looking for is
-https://www.mouser.co.uk/ProductDetail/579-MCP2562T-E-SN
+### CAN transceivers on the AIO board
 
-These are absolutely tiny and you'll be soldering them on here most likely:
+The Teensy has three CAN controllers built in, but you still need transceivers.
+The AIO 2.4 board has space for two transceivers, and the 4.x boards have space
+for one. The part you need is the
+[MCP2562](https://www.mouser.co.uk/ProductDetail/579-MCP2562T-E-SN).
 
-![image](./img/canbus-receivers-pcb.png)
+These are tiny. You'll most likely solder them on here:
 
-# The PCB of Tony
+![PCB layout with two footprints for the CAN transceivers marked in red](./img/canbus-receivers-pcb.png)
 
-CommonRail has an excellent resource including the code you need
-[here](https://github.com/MechanicTony/AOG_CAN_Teensy4.1) on how to learn about
-CANBUS, and control your machine with it. CAN controllers on Tonys board as per:
+### Tony's CANBUS board
 
-### CAN1
+CommonRail's [AOG_CAN_Teensy4.1](https://github.com/MechanicTony/AOG_CAN_Teensy4.1)
+repository has the code you need for Tony's board. It also explains how to learn
+about CAN bus and control your machine with it.
 
-Tractor BUS / armrest when the Engage message (button) is one a different bus
-from the valve.
+The board has three CAN channels:
 
-### CAN2
+| Channel | Bus                    | Used for                                                                 |
+| ------- | ---------------------- | ------------------------------------------------------------------------ |
+| CAN1    | Tractor bus or armrest | The engage message (button), when it's on a different bus from the valve |
+| CAN2    | ISOBUS                 | Not really in use. You can put the NMEA 2000 position on it              |
+| CAN3    | V-Bus (valve bus)      | Talking to the valve: read the angle, send the desired angle             |
 
-ISOBUS (not really in use) we can put NMEA2000 position on the bus
+Once you've assembled and flashed the board, set it up through its service menu
+over serial, with the Arduino IDE or a similar tool. Usually:
 
-### CAN3
+1. Set **P** for Panda mode at 460k (just like the AIO board).
+2. Select the brand the board should emulate.
 
-V-Bus or Valve Bus this is where we communicate with the valve. (Read the angle,
-send the desired angle)
+## Machines
 
-### Post assembly steps
+The generic CAN connector is a 9-pin diagnostic connector with this pinout:
 
-Once you have the board assembled and flashed use Arduino IDE or similar tool to
-do the necessary configuration via the Service menu over Serial.  
-Usually we set P for Panda mode at 460k (just like the AIO board)  
-Select the brand we should emulate.
+![The pinout of the 9-pin SAE J1939 diagnostic connector: A ground, B unswitched power, C tractor bus CAN-H, D tractor bus CAN-L, E to G not specified, H implement bus CAN-H, J implement bus CAN-L](./img/can-connector-pinout.png)
 
-# Machines
+### Case / New Holland
 
-## Generic CAN connector pinout:
+Turn on the necessary settings in the [HH menu](/hardware/files/NH_H3_Config.pdf).
+There's also a CH3 setting, which must be **NO**, or you'll get errors.
 
-![image](./img/can-connector-pinout.png)
+You may need to
+[calibrate the wheel angle sensor](/hardware/files/NH_Steering_Cal.pdf) as well.
 
-## Case / New Holland
+Find the pins for the bus: they vary from tractor to tractor. Use a CAN sniffer
+and the source code (`CAN_ALL_Brands`) to check that you see the right messages.
+Their content doesn't matter, only the message header. For example:
 
-Activate the necessary in the [HH menu](/hardware/files/NH_H3_Config.pdf) There's
-also a CH3 which MUST be NO else you'll have errors.
+```
+0x0CACAA08, EXT); //CaseIH Curve Data & Valve State Message
+```
 
-Maybe you need to [calibrate the WAS as well](/hardware/files/NH_Steering_Cal.pdf)
+### Massey Ferguson
 
-Locate the pins for the bus this varies from tractor to tractor. Use a CAN
-Sniffer and the sourcecode (CAN_ALL_Brands) to see if you see those messages. We
-don't care about their content just the message header. For example:
+Where the steering bus is:
 
-> 0x0CACAA08, EXT); //CaseIH Curve Data & Valve State Message
+![A compartment in a Massey Ferguson with two round connectors: the left one has a green and a yellow wire connected, the right one is capped](./img/can-massey-ferguson.png)
 
-## Massey Ferguson - steer bus location:
+Some models also have a black 3-pin DT connector with a CAN terminator.
 
-![image](./img/can-massey-ferguson.png) (There's also a black DT 3P connector
-with a CAN terminator on some models.)
+### Fendt
 
-## Fendt (V-Bus is for steering):
+The V-Bus is for steering.
 
-![image](./img/can-fendt.png)
+![The Fendt fuse box with the ISO-BUS, V-BUS, K-BUS and G-BUS connectors. Wires are connected to all but G-BUS](./img/can-fendt.png)
 
-![image](./img/can-fendt2.png)
+![A CAN board with a Teensy, three CAN transceivers and CAN1 to CAN3 terminals, with twisted pairs of wires connected](./img/can-fendt2.png)
 
-## Tracked Challengers
+### Tracked Challengers
 
-Here the WAS can't be sniffed. There's a 4pin DT connector behind the right
-cover where you want to attach yourself. There's no engage button by default so
-wire one for the CAN board. Put it gear, let it drive slow, move the steering a
-bit then engage from the tablet.
+The wheel angle sensor can't be sniffed. Connect to the 4-pin DT connector
+behind the right cover. There's no engage button by default, so wire one to the
+CAN board.
 
-## Claas
+To engage: put it in gear, let it drive slowly, move the steering wheel a bit,
+then engage from the tablet.
 
-This can only be steered if we break the factory quicksteer.  
-You'll have to modify the wiring harness. The necessary connectors can't be
-easily sourced however there's a similar connector where you can break or grind
-out the positioning tabs to make it fit.  
-Connector for the CAN (buy these in pairs)
+### Claas
 
-- 16pin: 2-963217-1 + 2-964449-1
-- 6pin: 5-967241-1 + 2-962349-1
+You can only steer it if you break the factory Quicksteer. You'll have to modify
+the wiring harness. The connectors you need are hard to get, but there's a
+similar connector that fits if you break or grind off its positioning tabs.
 
-We'll steal the 2 CAN circuits (Tractor -> CAN1 , Steer -> CAN3) + 12V from the
-6 pin connector.  
-Using the Serial Service tool of Teensy we need to modify the PVED valve
-settings.
+Connectors for the CAN bus (buy these in pairs):
 
-## Valtra
+- 16-pin: 2-963217-1 + 2-964449-1
+- 6-pin: 5-967241-1 + 2-962349-1
 
-It has a button to engage but it never worked. Easier to add your own button.
-Otherwise it's the same deal: Find the pins with the right can message. Add your
-controller and off you go.
+Take the two CAN circuits (tractor to CAN1, steering to CAN3) and 12 V from the
+6-pin connector. Then change the PVED valve settings with the Teensy's serial
+service tool.
 
-# How to engage steering?
+### Valtra
+
+It has a button to engage, but it never worked, so it's easier to add your own.
+Otherwise, it's the same as for the others: find the pins with the right CAN
+message, add your controller, and off you go.
+
+## Engage the steering
 
 Make sure that:
 
-- The tractor is in gear and drives
-- You're not riding the clutch
-- There was movement on the steering wheel in the last 30? or so seconds.
-- Operator is in the seat (yes a faulty seat switch can also give you trouble)
-- sometimes you need to be going forward at speeds greater than 1.5km/h but
-  under 25km/h sometimes you can engage even in reverse
-- Case / New Holland / CNH require the main switch to be turned OFF then ON
-  after every time you start the tractor
-- Road lockout / hydraulic lockout switch is NOT active
-- If Quicsteer / SpeedSteer or similar is present: It works
-- Sometimes it also helps if you set Steer Enable in steer settings to NONE and
-  engage from the tablet. (We'll worry about the presence of the pyhsical button
-  later.)
+- The tractor is in gear and driving.
+- You're not riding the clutch.
+- The steering wheel moved in the last 30 seconds or so.
+- The operator is in the seat. A faulty seat switch can also cause trouble.
+- The speed is right. Sometimes you need to drive forward at more than 1.5 km/h
+  and less than 25 km/h. Sometimes you can engage even in reverse.
+- On Case, New Holland and CNH tractors, you've turned the main switch
+  off and on again since you started the tractor. They need this every time.
+- The road lockout or hydraulic lockout switch isn't on.
+- Quicksteer, SpeedSteer or similar, if present, works.
 
-# Other links
-
-If you want to learn how to sniff the CANBUS and find out joystick codes etc,
-watch this: https://youtu.be/O01Fy4dBw6s
+Sometimes it also helps to set **External Enable** to **None** (see
+[Auto Steer](/software/agopengps-orientation/auto-steer/#config)) and engage
+from the tablet. You can sort out the physical button later.

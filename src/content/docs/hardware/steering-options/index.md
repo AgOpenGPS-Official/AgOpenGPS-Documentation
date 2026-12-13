@@ -1,6 +1,6 @@
 ---
 title: 'Steering options'
-description: 'The ways AgOpenGPS can steer your tractor (CANBUS, Keya motor, DIY motor, hydraulic valve or Danfoss valve), and which one suits yours.'
+description: 'The ways AgOpenGPS can steer your tractor (CAN bus, Keya motor, DIY motor, hydraulic valve or Danfoss valve), and which one suits yours.'
 sidebar:
   order: 2
 childList: true
@@ -16,7 +16,7 @@ prepared for factory autosteer, and if so, what kind of steering it has.
 
 | Option                                                     | How it steers                                                           | Cytron motor driver |
 | ---------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------- |
-| [CANBUS](/hardware/steering-options/canbus/)               | Over the tractor's CAN bus                                              | Not needed          |
+| [CAN bus](/hardware/steering-options/canbus/)              | Over the tractor's CAN bus                                              | Not needed          |
 | [Danfoss valve](/hardware/steering-options/danfoss-valve/) | Through the tractor's Danfoss integrated autosteer valve                | Not needed          |
 | Factory PWM valve (no page yet)                            | A factory valve with separate left and right PWM inputs (not a Danfoss) | Needed              |
 
@@ -31,13 +31,13 @@ prepared for factory autosteer, and if so, what kind of steering it has.
 ## What you need
 
 Apart from the steering itself, the options use the parts listed in
-[What to buy](/hardware/what-to-buy/). All options except CANBUS also need a
+[What to buy](/hardware/what-to-buy/). All options except CAN bus also need a
 [wheel angle sensor](/hardware/components/wheel-angle-sensor/), or you use the
 one on the tractor.
 
 What each option needs on top:
 
-- **CANBUS:** a CAN transceiver (MCP2562) soldered onto the all-in-one board,
+- **CAN bus:** a CAN transceiver (MCP2562) soldered onto the all-in-one board,
   or Tony's CANBUS board instead of the all-in-one board. Tony's board is a
   self-assembly board ([build files](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB));
   a micro F9P is recommended for it.

@@ -31,7 +31,7 @@ On top of the guidance hardware:
 - A [Teensy 4.1](/hardware/components/teensy-4-1/), the 'brain' of the
   board
 - A [wheel angle sensor](/hardware/components/wheel-angle-sensor/) (not needed
-  for CANBUS steering)
+  for steering over CAN bus)
 - A [steering actuator](/hardware/steering-options/), such as a Keya motor kit,
   a DIY motor or a hydraulic valve. Some steering options, such as steering
   through the tractor's CAN bus, need different parts; see their pages.
