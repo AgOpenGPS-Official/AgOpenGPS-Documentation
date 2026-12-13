@@ -1,51 +1,83 @@
 ---
 title: 'Steering via Danfoss valve'
-description: 'Information on using a Danfoss integrated autosteer valve for steering. Explains wiring, board requirements, jumper settings, and how to identify and connect Danfoss valves.'
+description: "Steering with the tractor's Danfoss integrated autosteer valve: how to identify it, the chip and jumpers the board needs, how the valve is controlled, and how to wire it."
 sidebar:
   label: 'Danfoss valve'
   order: 2
 ---
 
-The original Danfoss solution was a 3-wire installation.
+The Danfoss valve was the original integrated autosteer valve. Deere, AGCO, CNH
+and others have used it. It was the easiest way for a tractor manufacturer to
+add an autosteer valve: the valve is built right into the steering motor, so no
+extra plumbing is needed.
 
-The danfoss valve was the original integrated autosteer valve. They’ve been used
-by Deere, Agco, CNH, etc.
+## Identify a Danfoss valve
 
-It would have been the easiest way for a tractor manufacturer to add an
-autosteer valve, the valve is built right into the steer motor. No additional
-plumbing is required. If you have one of these, you do not need a Cytron, but
-your board must have the TC4227 (PCB4.1) chip installed. JLCPCB will fit these
-to version 4 builds if they're in stock at time of ordering them.
+![A valve block with an electrical connector, mounted next to the step of a red tractor](./img/danfoss-photo-1.png)
 
-Instead of sending a typical left or right [PWM](/glossary/#pwm) signal down separate channels,
-what they do instead is energise (or unlock) the Danfoss with the right channel
-and send a varying PWM signal down the left channel, where 50% is straight
-ahead, approx 15-25% is full left and 75-85% is full right (this is part of the
-safety systems to prevent shorts and such like causing unintended movement).
-Saying it again, the LEFT output therefore steers both left and right. Gnd must
-also be supplied of course. You should not power the lock via a relay, but drive
-from the board.
+![A Danfoss steering unit, with the electronics module and its connector on top](./img/danfoss-photo-2.png)
 
-![image](./img/danfoss-schematic.png)
+## What you need
 
-![image](./img/danfoss-pcb.png)
+- A tractor with a Danfoss valve
+- The TC4427 chip on the board
+- The jumpers on the board set for Danfoss (see
+  [Set up the board](#set-up-the-board))
 
-To use this configuration, your machine must have this kind of valve, you need
-the chip on the board and you need the jumpers positioned on the board at
-(picture).
+You don't need a Cytron motor driver.
 
-![image](./img/danfoss-pcb-jumper.png)
+:::note[Ordering the board from JLCPCB]
+JLCPCB fits the TC4427 chip to version 4 builds if it's in stock when you
+order.
+:::
 
-Sample Danfoss plug guide, but check with your module!!
+## How the valve is controlled
 
-![image](./img/danfoss-plug-guide.png)
+The valve doesn't get the usual left and right [PWM](/glossary/#pwm) signals on
+separate channels. Instead, the right channel energises (unlocks) the valve, and
+the left channel sends a varying PWM signal:
 
-## Identifying a Danfoss valve
+- 50% is straight ahead.
+- About 15–25% is full left.
+- About 75–85% is full right.
 
-![image](./img/danfoss-photo-1.png)
+This scheme is part of the safety system: it keeps shorts and similar faults
+from moving the steering by accident.
 
-![image](./img/danfoss-photo-2.png)
+In short: the left output steers both left and right.
 
-![image](./img/danfoss-pinout.png)
+## Set up the board
 
-You can find the 4-pin connector on the [Connectors](/hardware/components/connectors/) page
+The TC4427 chip (U14) and the Danfoss jumpers on the board:
+
+![The board layout with the TC4427 chip marked in red and the two Danfoss jumpers marked in orange: Danfoss Us near the top, and Danfoss below the chip](./img/danfoss-pcb.png)
+
+![The two Danfoss jumpers circled in red on an assembled board, next to the TC4427 chip](./img/danfoss-pcb-jumper.png)
+
+The schematic of this part of the board:
+
+![The schematic of the Danfoss part of the board: the LEFT output, the Danfoss Us jumper (H22), the LOCK output with its jumper (H21) and the TC4427 driver (U14)](./img/danfoss-schematic.png)
+
+## Wire the valve
+
+The original Danfoss solution was a 3-wire installation. Ground must be
+connected too. Drive the lock from the board, not through a relay.
+
+Sample pinout for PVEA, PVEH and PVES valves:
+
+| Connector     | Pin 1 | Pin 2 | Pin 3  | Pin 4  |
+| ------------- | ----- | ----- | ------ | ------ |
+| 4-pin AMP     | Us    | Udc   | Ground | Error  |
+| 4-pin Deutsch | Us    | Error | Ground | Udc    |
+| 4-pin DIN     | Udc   | Us    | Error  | Ground |
+
+:::caution
+Always check the pinout of your own valve module.
+:::
+
+The AMP version in detail:
+
+![The table and drawing for the standard PVE with AMP connector: pin 1 Us, pin 2 Udc, pin 3 ground, pin 4 error. On PVEM the error pin isn't used. The ground pins are connected internally](./img/danfoss-pinout.png)
+
+A 4-pin connector for the Danfoss valve is on the
+[Connectors](/hardware/components/connectors/#4-pin) page.
