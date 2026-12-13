@@ -1,126 +1,135 @@
 ---
 title: 'Steering with Keya motor'
-description: 'Guide for installing and using the Keya motorized steering wheel. Includes ordering information, wiring diagrams, adapter types, and links to templates and firmware for integration with AgOpenGPS.'
+description: 'Ordering, choosing the adapter, mounting, wiring and loading the firmware for the Keya motorised steering wheel.'
 sidebar:
   label: 'Keya motor'
-  order: 7
+  order: 3
 ---
 
-You can use this as a guide for installation:
-https://discourse.agopengps.com/t/keya-canbus-motor-great-success-many-happy-etc/14174
+The Keya motor is a motorised steering wheel. It replaces the tractor's
+steering wheel and sits on an adapter that fits the steering shaft. AgOpenGPS
+controls it over CAN bus, so you don't need a Cytron motor driver.
 
-https://youtu.be/ANboPyvSWBE
+For a walkthrough of a whole installation, see the
+[installation thread on the forum](https://discourse.agopengps.com/t/keya-canbus-motor-great-success-many-happy-etc/14174)
+and this [video](https://youtu.be/ANboPyvSWBE).
 
-To order, the official link for the latest version of the steering wheel -
-direct from Keya themselves - is
-[here](https://www.aliexpress.com/item/1005006800593966.html). PLEASE NOTE:
-there are imitators on AliExpress selling Keya-lookalike motors. The link here
-is to their official shop. Please support Keya as they are known to work well,
-and we have great support from the manufacturer. Other motors are not always
-known to work correctly, and Keya cannot support them if you come to the channel
-asking for help.
+## Order the motor
 
-Keya reference manual:
-[Keya KY170DD01005-08G v2.4.pdf](https://github.com/AgOpenGPS-Official/Boards/files/15389407/Keya.KY170DD01005-08G.v2.4.pdf)
+Order the motor from
+[Keya's official shop on AliExpress](https://www.aliexpress.com/item/1005006800593966.html)
+(the full kit with the gen 4e motor), or the
+[kit with the dual-spoked wheel](https://www.aliexpress.com/item/1005005599675332.html).
+Other sellers offer lookalike motors. These don't always work correctly, and
+Keya can't help with them. Keya's own motors are known to work well, and Keya
+supports them.
 
-If you're in Europe you might want to check
-[navisklep.pl](https://navisklep.pl/p/silnik-kierownica-keya/) They'll supply
-with the 3 spoked wheel.
+![The Keya kit: the three-spoked steering wheel with the motor, mounting brackets, a cable harness, a USB adapter with its cable, and screws](./img/keya-kit.png)
 
-## Links
+When you order, choose the adapter for your tractor (see
+[Choose the adapter](#choose-the-adapter)).
 
-### [The full kit, gen4e motor](https://www.aliexpress.com/item/1005006800593966.html) or [the dual-spoked wheel](https://www.aliexpress.com/item/1005005599675332.html)<<<< this is what you want
+For the details of the motor, see the
+[Keya reference manual](https://github.com/AgOpenGPS-Official/Boards/files/15389407/Keya.KY170DD01005-08G.v2.4.pdf)
+(KY170DD01005-08G). Keya makes several generations of the motor:
 
-![alt text](./img/keya-dual.png)
+![Keya's table of motor types: the 2nd generation (KY170DD01005-08F), the 3rd generation (KY170DD01005-08G) and the motor with absolute encoder (KY170DD01005-08G-V1), with their work modes, control signals and encoders](./img/keya-auto-steer-motor-types.png)
 
-![image](./img/keya.png)
+:::note[In Europe]
+[Navisklep.pl](https://navisklep.pl/k/keya-motor/) also sells Keya motors with
+the three-spoked wheel.
+:::
 
-Remember to select the correct adapter when ordering!
-![alt text](./img/keyaadapter.png)
+## Choose the adapter
 
-### Additional parts
+The adapter connects the motor to the tractor's steering shaft. When you order,
+say which adapter you need, and whether you need more than one. On AliExpress,
+**View more** shows all adapter types.
 
-Just a steering wheel, no motor:
-https://www.aliexpress.com/item/1005006723020417.html
+Keya's chart lists which adapter fits which tractor, with the number of teeth
+and the shaft size. The chart below might be out of date, so check the one on
+the AliExpress page.
 
-Adapter type A: https://www.aliexpress.com/item/1005006590788935.html
+![Keya's chart of adapters for different tractors, with adapter model, tractor brands and models, number of teeth and adapter size](./img/keya-adapter-list.png)
 
-Adapter type D: https://www.aliexpress.com/item/1005006590913968.html
+:::caution
+Always measure the diameter and count the splines of your steering shaft
+yourself. This table is only a reference.
+:::
 
-Adapter type F: https://www.aliexpress.com/item/1005006591675066.html
-
-Adapter type N: https://www.aliexpress.com/item/1005006591480010.html
-
-Adapter type NH40: https://www.aliexpress.com/item/1005006591353337.html
-
-You need to specify when ordering which steering boss you require (and let them
-know if you require additional ones). Pay attention to the aliexpress link, the
-"View more" bit will list all the adapter types. NOTE: this list below might be
-out of date as more models are added, so look for this chart on the aliexpress
-link!!
-
-![image](./img/aliexpress-view-more.png)
-
-![image](./img/keya-adapter-list.png)
-
-![image](./img/keyatemplate.png)
-
-Download this [Keya template](/hardware/files/KeyaTemplate.pdf), to help with
-marking out for brackets or this template for the new 1.4 motor.
-
-Replacement connectors: https://www.aliexpress.com/item/1005002498869200.html
-
-![image](./img/keya-replacement-connector.png)
-
-Connections:
-
-![image](./img/keya-connector.png)
-
-![image](./img/keya-connector-pinout.png)
-
-You’ll be powering 12V to pin 1, and GND to pin2 - and don’t power this through
-the AOG board! Put it on its own supply with a big huge “OFF!” switch for
-safety.
-
-Pin 6 (CANH) goes to pin 16 on ampseal and pin 7 (CANL) goes to pin 17.
-
-If you have the 4th gen motor that comes with the Deutsch connector, go by this
-instead:
-
-![image](./img/keya8pindeutsch.png)
-
-You’ll need a modified [firmware](/glossary/#firmware) and while the hope is that this eventually goes
-to mainstream, at the moment it’s still considered as in-testing, so I haven’t
-submitted a PR to the main branch as yet.
-
-You can find my modified firmware
-[here](https://github.com/lansalot/AgOpenGPS_Boards/blob/Keya/TeensyModules/V4.1/Firmware/AOG-Keya-CANBUS.hex)
-but make life easier by using
-[AOG-Config-O-Matic!](https://github.com/lansalot/AOGConfigOMatic/releases)
-
-# Motor types
-
-![image](./img/keya-auto-steer-motor-types.png)
-
-# Cables
-
-7-pin https://www.aliexpress.com/item/1005007135464376.html
-
-12-pin https://www.aliexpress.com/item/1005007144678100.html
-
-# Known fittings
-
-## Note - you should ALWAYS measure the diameter and count the splines yourself. This is for reference only.
+Adapters that users have fitted:
 
 | Type | Tractor                                                                                                          |
 | ---- | ---------------------------------------------------------------------------------------------------------------- |
 | A    | Case 5150<br>Case Puma 160<br>Deutz Agrofarm<br>John Deere 7x30, 6x30, 6300, 8300<br>Landini 6-115H<br>NH T5.120 |
 | A+   | NH TS125a<br>NH T6/T7                                                                                            |
-| B    |                                                                                                                  |
 | D    | Deutz 5110 TTV<br>Fendt 718 SCR, Favorit 511C                                                                    |
 | F    | Bateman, Sands, Knight sprayers                                                                                  |
-| K    |                                                                                                                  |
 | N    | Case MX110<br>Claas Axion<br>Fendt 936<br>Massey Ferguson 5413<br>Case Magnum 310 2013                           |
 | NH40 | NH T5050                                                                                                         |
 | T    | Kubota B3400                                                                                                     |
-| W    |                                                                                                                  |
+
+Spare parts on AliExpress:
+
+- [Steering wheel without motor](https://www.aliexpress.com/item/1005006723020417.html)
+- Adapters:
+  [type A](https://www.aliexpress.com/item/1005006590788935.html),
+  [type D](https://www.aliexpress.com/item/1005006590913968.html),
+  [type F](https://www.aliexpress.com/item/1005006591675066.html),
+  [type N](https://www.aliexpress.com/item/1005006591480010.html),
+  [type NH40](https://www.aliexpress.com/item/1005006591353337.html)
+
+## Mount the motor
+
+To mark out the holes for the brackets, print the
+[Keya template](/hardware/files/KeyaTemplate.pdf).
+
+Keya's dimension drawing shows the motor's measurements:
+
+![Keya's dimension drawing of the motor, with its measurements, motor parameters and connector pin table](./img/keya-dimensions.png)
+
+## Wire the motor
+
+Depending on the generation, the motor has a round 7-pin connector or, on the
+4th generation, an 8-pin Deutsch connector (DT04-8P). Both use the same pin
+numbers:
+
+| Pin | Signal           | Connect to                                  |
+| --- | ---------------- | ------------------------------------------- |
+| 1   | Power +          | 12 V, through an off switch                 |
+| 2   | Power −          | Ground of the same supply                   |
+| 3   | RS232 TX         | —                                           |
+| 4   | RS232 RX         | —                                           |
+| 5   | Ground (0 V)     | —                                           |
+| 6   | CAN-H            | Pin 16 of the AIO board's Ampseal connector |
+| 7   | CAN-L            | Pin 17 of the AIO board's Ampseal connector |
+| 8   | SET (8-pin only) | —                                           |
+
+Don't power the motor through the board. Give it its own supply, with a big off
+switch for safety.
+
+### Round 7-pin connector
+
+![The motor's round 7-pin connector, with the pin numbers](./img/keya-connector.png)
+
+![Wiring diagram, looking at the pins of the Keya motor socket and of the AIO board's Ampseal socket: the 12 V supply's positive goes through an off switch to Keya pin 1 (upper left) and its negative to pin 2 (upper right). Keya pin 6 (CAN-H, lower left) goes to Ampseal pin 16, the leftmost pin of the bottom row, and pin 7 (CAN-L, lower right) to pin 17, next to it](./img/keya-wiring-7-pin.svg)
+
+### 8-pin Deutsch connector
+
+![Wiring diagram, looking at the pins of the Keya Deutsch DT04-8P connector and of the AIO board's Ampseal socket. The Deutsch connector has pins 5 to 8 in the top row and 4 to 1 in the bottom row. The 12 V supply's positive goes through an off switch to pin 1 (bottom right) and its negative to pin 2, next to it. Pin 6 (CAN-H, top row, second from left) goes to Ampseal pin 16, the leftmost pin of the bottom row, and pin 7 (CAN-L, next to it) to pin 17](./img/keya-wiring-deutsch.svg)
+
+### Cables and connectors
+
+On AliExpress:
+
+- Cables: [7-pin](https://www.aliexpress.com/item/1005007135464376.html),
+  [12-pin](https://www.aliexpress.com/item/1005007144678100.html)
+- [Replacement connectors](https://www.aliexpress.com/item/1005002498869200.html)
+
+## Load the firmware
+
+The Keya motor needs a modified [firmware](/glossary/#firmware) on the Teensy:
+[AOG-Keya-CANBUS.hex](https://github.com/lansalot/AgOpenGPS_Boards/blob/Keya/TeensyModules/V4.1/Firmware/AOG-Keya-CANBUS.hex).
+It's easier to use AOG-Configomatic, which has Keya firmware in the **Keya**
+folder of its firmware list. For both ways, see
+[Configuring the Teensy](/hardware/setup/configuring-the-teensy/).

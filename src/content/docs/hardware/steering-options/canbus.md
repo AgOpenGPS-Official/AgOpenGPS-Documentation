@@ -3,7 +3,7 @@ title: 'Steering via CANBUS'
 description: 'Steering a steer-ready tractor over CANBUS: the CANBUS board and parts, notes for Case/New Holland, Massey Ferguson, Fendt, Challenger, Claas and Valtra, and what it takes to engage.'
 sidebar:
   label: 'CANBUS'
-  order: 10
+  order: 1
 ---
 
 CommonRail has written a superb guide on how to investigate the CANbus on your
