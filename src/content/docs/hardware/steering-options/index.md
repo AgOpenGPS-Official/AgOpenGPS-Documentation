@@ -41,7 +41,7 @@ What each option needs on top:
   or Tony's CANBUS board instead of the all-in-one board. Tony's board is a
   self-assembly board ([build files](https://github.com/AgOpenGPS-Official/Boards/tree/main/CANBUS/PCB));
   a micro F9P is recommended for it.
-- **Danfoss valve:** the TC4227 chip on the all-in-one board (JLCPCB only
+- **Danfoss valve:** the TC4427 chip on the all-in-one board (JLCPCB only
   fits it if it's in stock when you order) and jumpers set on the board.
 - **Factory PWM valve:** a
   [Cytron motor driver](/hardware/components/cytron-motor-driver/).
