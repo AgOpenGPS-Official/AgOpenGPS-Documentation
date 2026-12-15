@@ -44,7 +44,9 @@ calculate a virtual one at your position. You need one of these:
 - **A commercial service.** A paid subscription to a network of base stations.
 - **Your own base station.** A second receiver at a fixed point on your farm,
   which you can also share with your neighbours through a community caster. See
-  [FreeRTK](https://github.com/lansalot/FreeRTK/blob/main/README.md).
+  [FreeRTK](https://github.com/lansalot/FreeRTK/blob/main/README.md). To keep
+  it private instead, use a hosted caster such as
+  [RoboGNSS](https://robognss.com), which is free for one base and two rovers.
 
 Whichever you choose, the base station should be close to your fields. The
 further away it is, the longer the receiver takes to get a fix and the less
